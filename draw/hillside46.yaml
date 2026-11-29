@@ -12,7 +12,7 @@ layers:
   - I
   - O
   - P
-  - '&aim AIM_TOG'
+  - $$phosphor:regular/cheese$$
   - {t: '!', h: '|'}
   - {t: A, h: Gui}
   - {t: S, h: Alt}
@@ -31,11 +31,11 @@ layers:
   - C
   - V
   - B
-  - APP
-  - Caps Word
+  - $$material:menu$$
+  - $$material:shift_lock$$
   - N
   - M
-  - {t: ',', h: __COMPOSITE_smart_mouse__}
+  - {t: ',', h: '$$material:pest_control_rodent$$'}
   - {t: ., h: '$$material:drag_pan$$'}
   - /
   - {t: '''', h: '"'}
@@ -55,10 +55,10 @@ layers:
   - {type: trans}
   - {type: trans}
   - UNDO
-  - Home
-  - PgDn
-  - PgUp
-  - End
+  - ⇱
+  - ⇟
+  - ⇞
+  - ⇲
   - {type: trans}
   - {type: trans}
   - Gui
@@ -90,9 +90,9 @@ layers:
   - {type: held}
   - {type: trans}
   - {type: trans}
-  - ENTER
-  - ⌫
-  - ⌦
+  - {type: trans}
+  - {type: trans}
+  - {type: trans}
   - {type: trans}
   Mouse:
   - {type: trans}
@@ -173,7 +173,7 @@ layers:
   - {type: trans}
   - {type: trans}
   - {type: trans}
-  - BT CLR
+  - __COMPOSITE_bt_clear__
   - __COMPOSITE_bt_slot_1__
   - __COMPOSITE_bt_slot_2__
   - __COMPOSITE_bt_slot_3__
@@ -184,8 +184,8 @@ layers:
   - {type: trans}
   - {type: trans}
   - {type: held}
-  - STOP
-  - PLAY PAUSE
+  - $$mdi:stop$$
+  - $$mdi:play-pause$$
   - $$mdi:volume-off$$
   - {type: trans}
   Symbol:
@@ -288,7 +288,7 @@ layers:
   - F7
   - F4
   - F1
-  - PRINTSCREEN
+  - ⎙
   - {type: trans}
   - F13
   - F16
@@ -300,7 +300,7 @@ layers:
   - F8
   - F5
   - F2
-  - SCROLLLOCK
+  - ⇳⃣
   - {type: trans}
   - {t: F14, h: Shift}
   - {t: F17, h: Ctrl}
@@ -312,7 +312,7 @@ layers:
   - F9
   - F6
   - F3
-  - PAUSE BREAK
+  - ⎉⎊
   - {type: trans}
   - {type: trans}
   - {type: trans}
@@ -333,7 +333,7 @@ layers:
     '', '', '', '', '', '', '', '']
 combos:
 - p: [16, 19]
-  k: Caps Word
+  k: $$material:shift_lock$$
 - p: [0, 11]
   k: '&szia'
 - p: [12, 23]

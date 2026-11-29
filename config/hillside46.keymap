@@ -356,7 +356,7 @@ usually set to 0 for constant speed, 1 for uniform acceleration or
 &trans  &trans    &trans    &trans     &trans     &trans                                       &kp K_UNDO    &kp HOME  &kp PG_DN   &kp PG_UP    &kp END    &trans
 &trans  &kp LGUI  &kp LALT  &kp LCTRL  &kp LSHFT  &trans                                       &kp CAPSLOCK  &kp LEFT  &kp DOWN    &kp UP       &kp RIGHT  &trans
 &trans  &trans    &trans    &trans     &trans     &trans  &trans                     &trans    &kp K_REDO    &kp INS   &kp K_COPY  &kp K_PASTE  &kp K_CUT  &trans
-                                       &trans     &trans  &trans  &trans  &kp ENTER  &kp BSPC  &kp DELETE    &trans
+                                       &trans     &trans  &trans  &trans  &trans     &trans    &trans         &trans
             >;
 
             label = "Navigation";

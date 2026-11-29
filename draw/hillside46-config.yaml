@@ -38,16 +38,16 @@ legends:
       corner: tr
       color: mou
     - layer: Media
-      corner: bl
+      corner: tl
       color: med
     - layer: Symbol
-      corner: br
+      corner: tr
       color: sym
     - layer: Number
-      corner: br
+      corner: tr
       color: num
     - layer: Function
-      corner: br
+      corner: tr
       color: fun
 
 composite_legends:
@@ -137,68 +137,104 @@ composite_legends:
   "&msc SCRL_UP":
     marker: "__COMPOSITE_msc_scrl_up__"
     layout:
-      direction: vertical
+      direction: horizontal
       cross_align: center
-      gap: 0
-      padding: 1
+      gap: 1
+      padding: 2
     elements:
       - type: glyph
-        source: mdi
-        name: arrow-up-bold-circle-outline
-        size: 19
-      - type: text
-        value: SCRL
-        size: 11
-        weight: bold
+        source: phosphor
+        name: regular/mouse-scroll
+        size: 18
+      - type: glyph
+        source: phosphor
+        name: regular/arrow-up
+        size: 22
 
   "&msc SCRL_DOWN":
     marker: "__COMPOSITE_msc_scrl_down__"
     layout:
       direction: horizontal
       cross_align: center
-      gap: 3
-      padding: 1
-      max_width: 36
-      max_height: 18
+      gap: 0
+      padding: 3
     elements:
       - type: glyph
+        source: phosphor
+        name: regular/scroll
+        size: 21
+      - type: glyph
         source: mdi
-        name: arrow-down-bold-circle-outline
-        size: 15
-      - type: text
-        value: SCROLL
-        size: 9
-        weight: bold
-
+        name: arrow-down
+        size: 18
+  
   "&msc SCRL_LEFT":
     marker: "__COMPOSITE_msc_scrl_left__"
     layout:
       direction: horizontal
-      alignment: center
-      spacing: 2
+      cross_align: center
+      gap: 1
+      padding: 3
     elements:
       - type: glyph
+        source: phosphor
+        name: regular/scroll
+        size: 21
+      - type: glyph
         source: mdi
-        name: arrow-left-bold-circle-outline
-        size: 15
-      - type: text
-        value: SCROLL
-        size: 8
-
+        name: arrow-left
+        size: 18
+  
   "&msc SCRL_RIGHT":
     marker: "__COMPOSITE_msc_scrl_right__"
     layout:
       direction: horizontal
-      alignment: center
-      spacing: 2
+      cross_align: center
+      gap: 1
+      padding: 3
+    elements:
+      - type: glyph
+        source: phosphor
+        name: regular/scroll
+        size: 21
+      - type: glyph
+        source: mdi
+        name: arrow-right
+        size: 18
+  
+  "&bt BT_CLR":
+    marker: "__COMPOSITE_bt_clear__"
+    layout:
+      direction: horizontal
+      cross_align: center
+      gap: 1
+      padding: 1
     elements:
       - type: glyph
         source: mdi
-        name: arrow-right-bold-circle-outline
-        size: 15
+        name: bluetooth
+        size: 21
+      - type: glyph
+        source: fa
+        name: solid/broom
+        size: 21
+  
+  "&bt BT_SEL 0":
+    marker: "__COMPOSITE_bt_slot_1__"
+    layout:
+      direction: horizontal
+      cross_align: center
+      gap: 1
+      padding: 1
+    elements:
+      - type: glyph
+        source: mdi
+        name: bluetooth
+        size: 21
       - type: text
-        value: SCROLL
-        size: 8
+        value: "1"
+        size: 13
+        weight: bold
 
   "&bt BT_SEL 0":
     marker: "__COMPOSITE_bt_slot_1__"
