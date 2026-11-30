@@ -34,7 +34,7 @@ manifest:
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: 4de313367288aad5aeaa1243890e40dc813f7008 # main (2026-11-16)
+      revision: 08a86e6690e06399334f8f52eca558ff12a09fbd # main (2026-11-30)
       import: app/west.yml
 
     # ZMK modules
@@ -72,6 +72,11 @@ manifest:
           - lvgl  # imported independently by ZMK
           - mbedtls
           - tinycrypt
+
+    #Anti-idle-mode
+    - name: zmk-anti-idle
+      remote: assadiTest
+      revision: d77adf04e9c2a39d2dc1dac0e53aabe982d7f10f # main (2026-11-30)
 
     # --- imported projects pinned by pin-west; do not edit ---
     - name: cmsis # via zephyr (west.yml)
@@ -113,11 +118,6 @@ manifest:
       revision: 6cb4c283e76209d59c45fbcb218800cd19e9339d
       path: modules/msgs/zmk-studio-messages
     # --- end of imported projects ---
-
-    #Anti-idle-mode
-    - name: zmk-anti-idle
-      remote: assadiTest
-      revision: main
 
       
   self:
