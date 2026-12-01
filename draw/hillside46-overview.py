@@ -693,28 +693,63 @@ def compose_svg(
 
             cursor += item["height"] + gap
 
+
         if item["type"] == "glyph":
             vx, vy, vw, vh = item["view_box"]
 
-            nested = ET.SubElement(
+            # Match the existing nested SVG behavior:
+            # preserveAspectRatio="xMidYMid meet".
+            scale = min(
+                item["width"] / vw,
+                item["height"] / vh,
+            )
+
+            rendered_width = vw * scale
+            rendered_height = vh * scale
+
+            offset_x = (
+                x + (item["width"] - rendered_width) / 2
+            )
+            offset_y = (
+                y + (item["height"] - rendered_height) / 2
+            )
+
+            translate_x = offset_x - vx * scale
+            translate_y = offset_y - vy * scale
+
+            # Preserve source SVG presentation attributes.
+            presentation = {
+                key: value
+                for key, value in item["root"].attrib.items()
+                if key.lower() not in {
+                    "viewbox",
+                    "width",
+                    "height",
+                    "x",
+                    "y",
+                    "preserveaspectratio",
+                }
+            }
+
+            presentation["transform"] = (
+                f"matrix("
+                f"{format_number(scale)} 0 0 "
+                f"{format_number(scale)} "
+                f"{format_number(translate_x)} "
+                f"{format_number(translate_y)}"
+                f")"
+            )
+
+            presentation.setdefault("color", "inherit")
+
+            nested_group = ET.SubElement(
                 group,
-                svg_tag("svg"),
-                {
-                    "x": format_number(x),
-                    "y": format_number(y),
-                    "width": format_number(item["width"]),
-                    "height": format_number(item["height"]),
-                    "viewBox": " ".join(
-                        format_number(v)
-                        for v in (vx, vy, vw, vh)
-                    ),
-                    "preserveAspectRatio": "xMidYMid meet",
-                    "color": "inherit",
-                },
+                svg_tag("g"),
+                presentation,
             )
 
             for child in item["root"]:
-                nested.append(copy.deepcopy(child))
+                nested_group.append(copy.deepcopy(child))
 
         else:
             text = ET.SubElement(
@@ -740,8 +775,8 @@ def compose_svg(
                     "lengthAdjust": "spacingAndGlyphs",
                 },
             )
-
             text.text = item["value"]
+
 
     return ET.tostring(root, encoding="unicode")
 

@@ -215,7 +215,7 @@ draw_config:
   dark_mode: true
   footer_text: "Hillside46"
   glyph_tap_size: 23
-  glyph_hold_size: 18
+  glyph_hold_size: 36
   glyph_shifted_size: 14
   legend_rel_y: 1
   outer_pad_w: 10
