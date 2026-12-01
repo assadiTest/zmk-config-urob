@@ -305,10 +305,25 @@ def find_glyph_references(value) -> set[str]:
 
 
 def serialize_glyph(root: ET.Element) -> str:
-    """Serialize an SVG root into an embedded glyph definition."""
+    """Serialize an SVG root without XML namespace prefixes."""
 
-    return ET.tostring(root, encoding="unicode")
+    content = ET.tostring(
+        root,
+        encoding="unicode",
+    )
 
+    content = re.sub(
+        r'(<\/?)ns0:',
+        r'\1',
+        content,
+    )
+
+    content = content.replace(
+        ' xmlns:ns0="http://www.w3.org/2000/svg"',
+        ' xmlns="http://www.w3.org/2000/svg"',
+    )
+
+    return content
 
 def resolve_missing_glyphs(
     data: dict,
