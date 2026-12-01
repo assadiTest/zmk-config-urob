@@ -51,23 +51,6 @@ legends:
       color: fun
 
 composite_legends:
-  "&smart_mouse":
-    marker: "__COMPOSITE_smart_mouse__"
-    layout:
-      direction: vertical
-      cross_align: center
-      gap: 1
-      padding: 1
-    elements:
-      - type: glyph
-        source: material
-        name: pest_control_rodent
-        size: 21
-      - type: text
-        value: SMART
-        size: 12
-        weight: bold
-        width: 30
  
   "&mmv MOVE_UP":
     marker: "__COMPOSITE_mmv_move_up__"
