@@ -127,7 +127,7 @@ composite_legends:
     elements:
       - type: glyph
         source: phosphor
-        name: regular/mouse-scroll
+        name: regular/scroll
         size: 18
       - type: glyph
         source: phosphor
@@ -190,7 +190,7 @@ composite_legends:
     layout:
       direction: horizontal
       cross_align: center
-      gap: 1
+      gap: 0
       padding: 1
     elements:
       - type: glyph
@@ -200,25 +200,8 @@ composite_legends:
       - type: glyph
         source: fa
         name: solid/broom
-        size: 21
+        size: 17
   
-  "&bt BT_SEL 0":
-    marker: "__COMPOSITE_bt_slot_1__"
-    layout:
-      direction: horizontal
-      cross_align: center
-      gap: 1
-      padding: 1
-    elements:
-      - type: glyph
-        source: mdi
-        name: bluetooth
-        size: 21
-      - type: text
-        value: "1"
-        size: 13
-        weight: bold
-
   "&bt BT_SEL 0":
     marker: "__COMPOSITE_bt_slot_1__"
     layout:

@@ -915,6 +915,8 @@ def register_composite_glyphs(
             cache_dir,
             behavior,
         )
+        print(f"\nDEBUG GLYPH: {glyph_name}") # temporal
+        print(svg[:300]) # temporal
 
         # Validate generated SVG before registration.
         root, _ = validate_svg(
