@@ -130,8 +130,8 @@ composite_legends:
         name: regular/scroll
         size: 18
       - type: glyph
-        source: phosphor
-        name: regular/arrow-up
+        source: mdi
+        name: arrow-up
         size: 22
 
   "&msc SCRL_DOWN":
@@ -190,33 +190,33 @@ composite_legends:
     layout:
       direction: horizontal
       cross_align: center
-      gap: 0
-      padding: 1
+      gap: 0 
+      padding: 0
     elements:
       - type: glyph
         source: mdi
         name: bluetooth
-        size: 21
+        size: 15
       - type: glyph
         source: fa
         name: solid/broom
-        size: 17
+        size: 12
   
   "&bt BT_SEL 0":
     marker: "__COMPOSITE_bt_slot_1__"
     layout:
       direction: horizontal
       cross_align: center
-      gap: 1
-      padding: 1
+      gap: 0
+      padding: 0
     elements:
       - type: glyph
         source: mdi
         name: bluetooth
-        size: 21
+        size: 15
       - type: text
         value: "1"
-        size: 13
+        size: 10
         weight: bold
 
   "&bt BT_SEL 1":
@@ -224,16 +224,16 @@ composite_legends:
     layout:
       direction: horizontal
       cross_align: center
-      gap: 1
-      padding: 1
+      gap: 0
+      padding: 0
     elements:
       - type: glyph
         source: mdi
         name: bluetooth
-        size: 21
+        size: 15
       - type: text
         value: "2"
-        size: 13
+        size: 10
         weight: bold
 
   "&bt BT_SEL 2":
@@ -241,16 +241,16 @@ composite_legends:
     layout:
       direction: horizontal
       cross_align: center
-      gap: 1
-      padding: 1
+      gap: 0
+      padding: 0
     elements:
       - type: glyph
         source: mdi
         name: bluetooth
-        size: 21
+        size: 15
       - type: text
         value: "3"
-        size: 13
+        size: 10
         weight: bold
 
   "&bt BT_SEL 3":
@@ -258,16 +258,16 @@ composite_legends:
     layout:
       direction: horizontal
       cross_align: center
-      gap: 1
-      padding: 1
+      gap: 0
+      padding: 0
     elements:
       - type: glyph
         source: mdi
         name: bluetooth
-        size: 21
+        size: 15
       - type: text
         value: "4"
-        size: 13
+        size: 10
         weight: bold
 
   "&bt BT_SEL 4":
@@ -275,14 +275,14 @@ composite_legends:
     layout:
       direction: horizontal
       cross_align: center
-      gap: 1
-      padding: 1
+      gap: 0
+      padding: 0
     elements:
       - type: glyph
         source: mdi
         name: bluetooth
-        size: 21
+        size: 15
       - type: text
         value: "5"
-        size: 13
+        size: 10
         weight: bold

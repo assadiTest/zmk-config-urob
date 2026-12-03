@@ -1,22 +1,22 @@
-<svg width="910" height="639" viewBox="0 0 910 639" class="keymap" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="902" height="627" viewBox="0 0 902 627" class="keymap" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <defs>/* start glyphs */
 <svg id="composite_bt_BT_CLR_0382e9fb">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42.125 23" color="inherit"><g transform="scale(1)" color="inherit"><g id="mdi-bluetooth" transform="matrix(0.875 0 0 0.875 1 1)" color="inherit"><path d="M14.88,16.29L13,18.17V14.41M13,5.83L14.88,7.71L13,9.58M17.71,7.71L12,2H11V9.58L6.41,5L5,6.41L10.59,12L5,17.58L6.41,19L11,14.41V22H12L17.71,16.29L13.41,12L17.71,7.71Z" /></g><g transform="matrix(0.0332 0 0 0.0332 22 3)" color="inherit"><path fill="currentColor" d="M566.6 54.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192-34.7-34.7c-4.2-4.2-10-6.6-16-6.6-12.5 0-22.6 10.1-22.6 22.6l0 29.1 108.3 108.3 29.1 0c12.5 0 22.6-10.1 22.6-22.6 0-6-2.4-11.8-6.6-16l-34.7-34.7 192-192zM341.1 353.4L222.6 234.9c-42.7-3.7-85.2 11.7-115.8 42.3l-8 8c-22.3 22.3-34.8 52.5-34.8 84 0 6.8 7.1 11.2 13.2 8.2l51.1-25.5c5-2.5 9.5 4.1 5.4 7.9L7.3 473.4C2.7 477.6 0 483.6 0 489.9 0 502.1 9.9 512 22.1 512l173.3 0c38.8 0 75.9-15.4 103.4-42.8 30.6-30.6 45.9-73.1 42.3-115.8z" /></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28.5 15" color="inherit"><g transform="scale(1)" color="inherit"><g id="mdi-bluetooth" transform="matrix(0.625 0 0 0.625 0 0)" color="inherit"><path d="M14.88,16.29L13,18.17V14.41M13,5.83L14.88,7.71L13,9.58M17.71,7.71L12,2H11V9.58L6.41,5L5,6.41L10.59,12L5,17.58L6.41,19L11,14.41V22H12L17.71,16.29L13.41,12L17.71,7.71Z" /></g><g transform="matrix(0.0234 0 0 0.0234 15 1.5)" color="inherit"><path fill="currentColor" d="M566.6 54.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192-34.7-34.7c-4.2-4.2-10-6.6-16-6.6-12.5 0-22.6 10.1-22.6 22.6l0 29.1 108.3 108.3 29.1 0c12.5 0 22.6-10.1 22.6-22.6 0-6-2.4-11.8-6.6-16l-34.7-34.7 192-192zM341.1 353.4L222.6 234.9c-42.7-3.7-85.2 11.7-115.8 42.3l-8 8c-22.3 22.3-34.8 52.5-34.8 84 0 6.8 7.1 11.2 13.2 8.2l51.1-25.5c5-2.5 9.5 4.1 5.4 7.9L7.3 473.4C2.7 477.6 0 483.6 0 489.9 0 502.1 9.9 512 22.1 512l173.3 0c38.8 0 75.9-15.4 103.4-42.8 30.6-30.6 45.9-73.1 42.3-115.8z" /></g></g></svg>
 </svg>
 <svg id="composite_bt_BT_SEL_0_0017a44e">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31.28 23" color="inherit"><g transform="scale(1)" color="inherit"><g id="mdi-bluetooth" transform="matrix(0.875 0 0 0.875 1 1)" color="inherit"><path d="M14.88,16.29L13,18.17V14.41M13,5.83L14.88,7.71L13,9.58M17.71,7.71L12,2H11V9.58L6.41,5L5,6.41L10.59,12L5,17.58L6.41,19L11,14.41V22H12L17.71,16.29L13.41,12L17.71,7.71Z" /></g><text x="26.64" y="11.5" fill="inherit" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="bold" font-family="inherit" letter-spacing="0" textLength="7.28" lengthAdjust="spacingAndGlyphs">1</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20.6 15" color="inherit"><g transform="scale(1)" color="inherit"><g id="mdi-bluetooth" transform="matrix(0.625 0 0 0.625 0 0)" color="inherit"><path d="M14.88,16.29L13,18.17V14.41M13,5.83L14.88,7.71L13,9.58M17.71,7.71L12,2H11V9.58L6.41,5L5,6.41L10.59,12L5,17.58L6.41,19L11,14.41V22H12L17.71,16.29L13.41,12L17.71,7.71Z" /></g><text x="17.8" y="7.5" fill="inherit" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="bold" font-family="inherit" letter-spacing="0" textLength="5.6" lengthAdjust="spacingAndGlyphs">1</text></g></svg>
 </svg>
 <svg id="composite_bt_BT_SEL_1_6c7adc28">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31.28 23" color="inherit"><g transform="scale(1)" color="inherit"><g id="mdi-bluetooth" transform="matrix(0.875 0 0 0.875 1 1)" color="inherit"><path d="M14.88,16.29L13,18.17V14.41M13,5.83L14.88,7.71L13,9.58M17.71,7.71L12,2H11V9.58L6.41,5L5,6.41L10.59,12L5,17.58L6.41,19L11,14.41V22H12L17.71,16.29L13.41,12L17.71,7.71Z" /></g><text x="26.64" y="11.5" fill="inherit" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="bold" font-family="inherit" letter-spacing="0" textLength="7.28" lengthAdjust="spacingAndGlyphs">2</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20.6 15" color="inherit"><g transform="scale(1)" color="inherit"><g id="mdi-bluetooth" transform="matrix(0.625 0 0 0.625 0 0)" color="inherit"><path d="M14.88,16.29L13,18.17V14.41M13,5.83L14.88,7.71L13,9.58M17.71,7.71L12,2H11V9.58L6.41,5L5,6.41L10.59,12L5,17.58L6.41,19L11,14.41V22H12L17.71,16.29L13.41,12L17.71,7.71Z" /></g><text x="17.8" y="7.5" fill="inherit" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="bold" font-family="inherit" letter-spacing="0" textLength="5.6" lengthAdjust="spacingAndGlyphs">2</text></g></svg>
 </svg>
 <svg id="composite_bt_BT_SEL_2_b3b19888">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31.28 23" color="inherit"><g transform="scale(1)" color="inherit"><g id="mdi-bluetooth" transform="matrix(0.875 0 0 0.875 1 1)" color="inherit"><path d="M14.88,16.29L13,18.17V14.41M13,5.83L14.88,7.71L13,9.58M17.71,7.71L12,2H11V9.58L6.41,5L5,6.41L10.59,12L5,17.58L6.41,19L11,14.41V22H12L17.71,16.29L13.41,12L17.71,7.71Z" /></g><text x="26.64" y="11.5" fill="inherit" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="bold" font-family="inherit" letter-spacing="0" textLength="7.28" lengthAdjust="spacingAndGlyphs">3</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20.6 15" color="inherit"><g transform="scale(1)" color="inherit"><g id="mdi-bluetooth" transform="matrix(0.625 0 0 0.625 0 0)" color="inherit"><path d="M14.88,16.29L13,18.17V14.41M13,5.83L14.88,7.71L13,9.58M17.71,7.71L12,2H11V9.58L6.41,5L5,6.41L10.59,12L5,17.58L6.41,19L11,14.41V22H12L17.71,16.29L13.41,12L17.71,7.71Z" /></g><text x="17.8" y="7.5" fill="inherit" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="bold" font-family="inherit" letter-spacing="0" textLength="5.6" lengthAdjust="spacingAndGlyphs">3</text></g></svg>
 </svg>
 <svg id="composite_bt_BT_SEL_3_a3676d46">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31.28 23" color="inherit"><g transform="scale(1)" color="inherit"><g id="mdi-bluetooth" transform="matrix(0.875 0 0 0.875 1 1)" color="inherit"><path d="M14.88,16.29L13,18.17V14.41M13,5.83L14.88,7.71L13,9.58M17.71,7.71L12,2H11V9.58L6.41,5L5,6.41L10.59,12L5,17.58L6.41,19L11,14.41V22H12L17.71,16.29L13.41,12L17.71,7.71Z" /></g><text x="26.64" y="11.5" fill="inherit" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="bold" font-family="inherit" letter-spacing="0" textLength="7.28" lengthAdjust="spacingAndGlyphs">4</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20.6 15" color="inherit"><g transform="scale(1)" color="inherit"><g id="mdi-bluetooth" transform="matrix(0.625 0 0 0.625 0 0)" color="inherit"><path d="M14.88,16.29L13,18.17V14.41M13,5.83L14.88,7.71L13,9.58M17.71,7.71L12,2H11V9.58L6.41,5L5,6.41L10.59,12L5,17.58L6.41,19L11,14.41V22H12L17.71,16.29L13.41,12L17.71,7.71Z" /></g><text x="17.8" y="7.5" fill="inherit" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="bold" font-family="inherit" letter-spacing="0" textLength="5.6" lengthAdjust="spacingAndGlyphs">4</text></g></svg>
 </svg>
 <svg id="composite_bt_BT_SEL_4_d47654c1">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 31.28 23" color="inherit"><g transform="scale(1)" color="inherit"><g id="mdi-bluetooth" transform="matrix(0.875 0 0 0.875 1 1)" color="inherit"><path d="M14.88,16.29L13,18.17V14.41M13,5.83L14.88,7.71L13,9.58M17.71,7.71L12,2H11V9.58L6.41,5L5,6.41L10.59,12L5,17.58L6.41,19L11,14.41V22H12L17.71,16.29L13.41,12L17.71,7.71Z" /></g><text x="26.64" y="11.5" fill="inherit" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="bold" font-family="inherit" letter-spacing="0" textLength="7.28" lengthAdjust="spacingAndGlyphs">5</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20.6 15" color="inherit"><g transform="scale(1)" color="inherit"><g id="mdi-bluetooth" transform="matrix(0.625 0 0 0.625 0 0)" color="inherit"><path d="M14.88,16.29L13,18.17V14.41M13,5.83L14.88,7.71L13,9.58M17.71,7.71L12,2H11V9.58L6.41,5L5,6.41L10.59,12L5,17.58L6.41,19L11,14.41V22H12L17.71,16.29L13.41,12L17.71,7.71Z" /></g><text x="17.8" y="7.5" fill="inherit" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="bold" font-family="inherit" letter-spacing="0" textLength="5.6" lengthAdjust="spacingAndGlyphs">5</text></g></svg>
 </svg>
 <svg id="composite_mmv_MOVE_DOWN_937ab555">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 17" color="inherit"><g transform="scale(1)" color="inherit"><g id="mdi-arrow-down" transform="matrix(0.625 0 0 0.625 1 1)" color="inherit"><path d="M11,4H13V16L18.5,10.5L19.92,11.92L12,19.84L4.08,11.92L5.5,10.5L11,16V4Z" /></g><g transform="matrix(0.0135 0 0 0.0135 19 15)" color="inherit"><path d="M480-80q-118 0-199-81t-81-199v-260q0-118 81-199t199-81q118 0 199 81t81 199v260q0 118-81 199T480-80Zm30-540h190q0-81-53-144t-137-74v218Zm-250 0h190v-218q-84 11-137 74t-53 144Zm219.79 480q91.21 0 155.71-64.35Q700-268.7 700-360v-200H260v200q0 91.3 64.29 155.65Q388.58-140 479.79-140Zm.21-420Zm30-60Zm-60 0Zm30 60Z" /></g></g></svg>
@@ -40,7 +40,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 46 27" color="inherit"><g transform="scale(1)" color="inherit"><g fill="currentColor" transform="matrix(0.082 0 0 0.082 3 3)" color="inherit"><path d="M96,104a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H104A8,8,0,0,1,96,104Zm8,40h64a8,8,0,0,0,0-16H104a8,8,0,0,0,0,16Zm128,48a32,32,0,0,1-32,32H88a32,32,0,0,1-32-32V64a16,16,0,0,0-32,0c0,5.74,4.83,9.62,4.88,9.66h0A8,8,0,0,1,24,88a7.89,7.89,0,0,1-4.79-1.61h0C18.05,85.54,8,77.61,8,64A32,32,0,0,1,40,32H176a32,32,0,0,1,32,32V168h8a8,8,0,0,1,4.8,1.6C222,170.46,232,178.39,232,192ZM96.26,173.48A8.07,8.07,0,0,1,104,168h88V64a16,16,0,0,0-16-16H67.69A31.71,31.71,0,0,1,72,64V192a16,16,0,0,0,32,0c0-5.74-4.83-9.62-4.88-9.66A7.82,7.82,0,0,1,96.26,173.48ZM216,192a12.58,12.58,0,0,0-3.23-8h-94a26.92,26.92,0,0,1,1.21,8,31.82,31.82,0,0,1-4.29,16H200A16,16,0,0,0,216,192Z" /></g><g id="mdi-arrow-right" transform="matrix(0.75 0 0 0.75 25 4.5)" color="inherit"><path d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z" /></g></g></svg>
 </svg>
 <svg id="composite_msc_SCRL_UP_716f2faf">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 26" color="inherit"><g transform="scale(1)" color="inherit"><g fill="currentColor" transform="matrix(0.0703 0 0 0.0703 2 4)" color="inherit"><path d="M96,104a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H104A8,8,0,0,1,96,104Zm8,40h64a8,8,0,0,0,0-16H104a8,8,0,0,0,0,16Zm128,48a32,32,0,0,1-32,32H88a32,32,0,0,1-32-32V64a16,16,0,0,0-32,0c0,5.74,4.83,9.62,4.88,9.66h0A8,8,0,0,1,24,88a7.89,7.89,0,0,1-4.79-1.61h0C18.05,85.54,8,77.61,8,64A32,32,0,0,1,40,32H176a32,32,0,0,1,32,32V168h8a8,8,0,0,1,4.8,1.6C222,170.46,232,178.39,232,192ZM96.26,173.48A8.07,8.07,0,0,1,104,168h88V64a16,16,0,0,0-16-16H67.69A31.71,31.71,0,0,1,72,64V192a16,16,0,0,0,32,0c0-5.74-4.83-9.62-4.88-9.66A7.82,7.82,0,0,1,96.26,173.48ZM216,192a12.58,12.58,0,0,0-3.23-8h-94a26.92,26.92,0,0,1,1.21,8,31.82,31.82,0,0,1-4.29,16H200A16,16,0,0,0,216,192Z" /></g><g fill="currentColor" transform="matrix(0.0859 0 0 0.0859 21 2)" color="inherit"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z" /></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 26" color="inherit"><g transform="scale(1)" color="inherit"><g fill="currentColor" transform="matrix(0.0703 0 0 0.0703 2 4)" color="inherit"><path d="M96,104a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H104A8,8,0,0,1,96,104Zm8,40h64a8,8,0,0,0,0-16H104a8,8,0,0,0,0,16Zm128,48a32,32,0,0,1-32,32H88a32,32,0,0,1-32-32V64a16,16,0,0,0-32,0c0,5.74,4.83,9.62,4.88,9.66h0A8,8,0,0,1,24,88a7.89,7.89,0,0,1-4.79-1.61h0C18.05,85.54,8,77.61,8,64A32,32,0,0,1,40,32H176a32,32,0,0,1,32,32V168h8a8,8,0,0,1,4.8,1.6C222,170.46,232,178.39,232,192ZM96.26,173.48A8.07,8.07,0,0,1,104,168h88V64a16,16,0,0,0-16-16H67.69A31.71,31.71,0,0,1,72,64V192a16,16,0,0,0,32,0c0-5.74-4.83-9.62-4.88-9.66A7.82,7.82,0,0,1,96.26,173.48ZM216,192a12.58,12.58,0,0,0-3.23-8h-94a26.92,26.92,0,0,1,1.21,8,31.82,31.82,0,0,1-4.29,16H200A16,16,0,0,0,216,192Z" /></g><g id="mdi-arrow-up" transform="matrix(0.9167 0 0 0.9167 21 2)" color="inherit"><path d="M13,20H11V8L5.5,13.5L4.08,12.08L12,4.16L19.92,12.08L18.5,13.5L13,8V20Z" /></g></g></svg>
 </svg>
 <svg id="fa:solid/repeat">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M470.6 118.6c12.5-12.5 12.5-32.8 0-45.3l-64-64c-9.2-9.2-22.9-11.9-34.9-6.9S352 19.1 352 32l0 32-160 0C86 64 0 150 0 256 0 273.7 14.3 288 32 288s32-14.3 32-32c0-70.7 57.3-128 128-128l160 0 0 32c0 12.9 7.8 24.6 19.8 29.6s25.7 2.2 34.9-6.9l64-64zM41.4 393.4c-12.5 12.5-12.5 32.8 0 45.3l64 64c9.2 9.2 22.9 11.9 34.9 6.9S160 492.9 160 480l0-32 160 0c106 0 192-86 192-192 0-17.7-14.3-32-32-32s-32 14.3-32 32c0 70.7-57.3 128-128 128l-160 0 0-32c0-12.9-7.8-24.6-19.8-29.6s-25.7-2.2-34.9 6.9l-64 64z" /></svg>
@@ -78,6 +78,9 @@
 <svg id="mdi:volume-off">
 <svg xmlns="http://www.w3.org/2000/svg" id="mdi-volume-off" viewBox="0 0 24 24"><path d="M12,4L9.91,6.09L12,8.18M4.27,3L3,4.27L7.73,9H3V15H7L12,20V13.27L16.25,17.53C15.58,18.04 14.83,18.46 14,18.7V20.77C15.38,20.45 16.63,19.82 17.68,18.96L19.73,21L21,19.73L12,10.73M19,12C19,12.94 18.8,13.82 18.46,14.64L19.97,16.15C20.62,14.91 21,13.5 21,12C21,7.72 18,4.14 14,3.23V5.29C16.89,6.15 19,8.83 19,12M16.5,12C16.5,10.23 15.5,8.71 14,7.97V10.18L16.45,12.63C16.5,12.43 16.5,12.21 16.5,12Z" /></svg>
 </svg>
+<svg id="phosphor:regular/battery-charging">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,56H32A24,24,0,0,0,8,80v96a24,24,0,0,0,24,24H200a24,24,0,0,0,24-24V80A24,24,0,0,0,200,56Zm8,120a8,8,0,0,1-8,8H32a8,8,0,0,1-8-8V80a8,8,0,0,1,8-8H200a8,8,0,0,1,8,8Zm48-80v64a8,8,0,0,1-16,0V96a8,8,0,0,1,16,0ZM138.81,123.79a8,8,0,0,1,.35,7.79l-16,32a8,8,0,0,1-14.32-7.16L119.06,136H100a8,8,0,0,1-7.16-11.58l16-32a8,8,0,1,1,14.32,7.16L112.94,120H132A8,8,0,0,1,138.81,123.79Z" /></svg>
+</svg>
 <svg id="phosphor:regular/calculator">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M80,120h96a8,8,0,0,0,8-8V64a8,8,0,0,0-8-8H80a8,8,0,0,0-8,8v48A8,8,0,0,0,80,120Zm8-48h80v32H88ZM200,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V40A16,16,0,0,0,200,24Zm0,192H56V40H200ZM100,148a12,12,0,1,1-12-12A12,12,0,0,1,100,148Zm40,0a12,12,0,1,1-12-12A12,12,0,0,1,140,148Zm40,0a12,12,0,1,1-12-12A12,12,0,0,1,180,148Zm-80,40a12,12,0,1,1-12-12A12,12,0,0,1,100,188Zm40,0a12,12,0,1,1-12-12A12,12,0,0,1,140,188Zm40,0a12,12,0,1,1-12-12A12,12,0,0,1,180,188Z" /></svg>
 </svg>
@@ -92,6 +95,9 @@
 </svg>
 <svg id="phosphor:regular/mouse-right-click">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M144,16H112A64.07,64.07,0,0,0,48,80v96a64.07,64.07,0,0,0,64,64h32a64.07,64.07,0,0,0,64-64V80A64.07,64.07,0,0,0,144,16Zm-8,67.31,39.49-39.49A48.49,48.49,0,0,1,186.66,58l-46,46H136Zm55.78-7.78c.14,1.47.22,3,.22,4.47v24H163.31ZM161.41,35.28,136,60.69V32h8A47.73,47.73,0,0,1,161.41,35.28ZM112,32h8v72H64V80A48.05,48.05,0,0,1,112,32Zm32,192H112a48.05,48.05,0,0,1-48-48V120H192v56A48.05,48.05,0,0,1,144,224Z" /></svg>
+</svg>
+<svg id="phosphor:regular/usb">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M252.44,121.34l-48-32A8,8,0,0,0,192,96v24H72V72h33a32,32,0,1,0,0-16H72A16,16,0,0,0,56,72v48H8a8,8,0,0,0,0,16H56v48a16,16,0,0,0,16,16h32v8a16,16,0,0,0,16,16h32a16,16,0,0,0,16-16V176a16,16,0,0,0-16-16H120a16,16,0,0,0-16,16v8H72V136H192v24a8,8,0,0,0,12.44,6.66l48-32a8,8,0,0,0,0-13.32ZM136,48a16,16,0,1,1-16,16A16,16,0,0,1,136,48ZM120,176h32v32H120Zm88-30.95V111l25.58,17Z" /></svg>
 </svg>
 </defs>/* end glyphs */
 <style>svg path { fill: inherit; }
@@ -291,9 +297,9 @@ path.combo { stroke: #7f7f7f; }
 .keypos-43 text.hold { fill: var(--color-num); }
 .keypos-44 text.hold { fill: var(--color-fun); }
 </style>
-<g transform="translate(10, 0)" class="layer-qwerty">
-<text x="0" y="5" class="label" id="qwerty">qwerty</text>
-<g transform="translate(0, 10)">
+<g transform="translate(6, 0)" class="layer-qwerty">
+<text x="0" y="3" class="label" id="qwerty">qwerty</text>
+<g transform="translate(0, 6)">
 <g transform="translate(28, 91)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">`</text>
@@ -349,7 +355,7 @@ path.combo { stroke: #7f7f7f; }
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">I</text>
 <text x="-22" y="-22" class="key tl">⇟</text>
-<text x="-22" y="22" class="key bl">OUT TOG</text>
+<use href="#phosphor:regular/usb" xlink:href="#phosphor:regular/usb" x="-22" y="8" height="14" width="14.0" class="key bl glyph phosphor:regular/usb"/>
 </g>
 <g transform="translate(745, 45)" class="key keypos-9">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -415,7 +421,7 @@ path.combo { stroke: #7f7f7f; }
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">H</text>
 <text x="-22" y="-22" class="key tl"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
-<text x="-22" y="22" class="key bl">EP TOG</text>
+<use href="#phosphor:regular/battery-charging" xlink:href="#phosphor:regular/battery-charging" x="-22" y="8" height="14" width="14.0" class="key bl glyph phosphor:regular/battery-charging"/>
 </g>
 <g transform="translate(627, 100)" class="key keypos-19">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -503,43 +509,43 @@ path.combo { stroke: #7f7f7f; }
 <g transform="translate(515, 189)" class="key keypos-31">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <use href="#material:shift_lock" xlink:href="#material:shift_lock" x="-12" y="-10" height="23" width="23.0" class="key tap glyph material:shift_lock"/>
-<use href="#composite_bt_BT_CLR_0382e9fb" xlink:href="#composite_bt_BT_CLR_0382e9fb" x="-22" y="-22" height="14" width="25.641304347826086" class="key tl glyph composite_bt_BT_CLR_0382e9fb"/>
+<use href="#composite_bt_BT_CLR_0382e9fb" xlink:href="#composite_bt_BT_CLR_0382e9fb" x="-22" y="-22" height="14" width="26.6" class="key tl glyph composite_bt_BT_CLR_0382e9fb"/>
 </g>
 <g transform="translate(571, 164)" class="key keypos-32">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">N</text>
 <text x="-22" y="-22" class="key tl">REDO</text>
-<use href="#composite_bt_BT_SEL_0_0017a44e" xlink:href="#composite_bt_BT_SEL_0_0017a44e" x="-22" y="8" height="14" width="19.04" class="key bl glyph composite_bt_BT_SEL_0_0017a44e"/>
+<use href="#composite_bt_BT_SEL_0_0017a44e" xlink:href="#composite_bt_BT_SEL_0_0017a44e" x="-22" y="8" height="14" width="19.22666666666667" class="key bl glyph composite_bt_BT_SEL_0_0017a44e"/>
 </g>
 <g transform="translate(627, 156)" class="key keypos-33">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">M</text>
 <text x="-22" y="-22" class="key tl">Ins</text>
 <use href="#composite_msc_SCRL_LEFT_f91377ad" xlink:href="#composite_msc_SCRL_LEFT_f91377ad" x="-2" y="-22" height="14" width="23.85185185185185" class="key tr glyph composite_msc_SCRL_LEFT_f91377ad"/>
-<use href="#composite_bt_BT_SEL_1_6c7adc28" xlink:href="#composite_bt_BT_SEL_1_6c7adc28" x="-22" y="8" height="14" width="19.04" class="key bl glyph composite_bt_BT_SEL_1_6c7adc28"/>
+<use href="#composite_bt_BT_SEL_1_6c7adc28" xlink:href="#composite_bt_BT_SEL_1_6c7adc28" x="-22" y="8" height="14" width="19.22666666666667" class="key bl glyph composite_bt_BT_SEL_1_6c7adc28"/>
 </g>
 <g transform="translate(683, 140)" class="key keypos-34">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">,</text>
-<use href="#material:pest_control_rodent" xlink:href="#material:pest_control_rodent" x="-18" y="-14" height="36" width="36.0" class="key hold glyph material:pest_control_rodent"/>
+<use href="#material:pest_control_rodent" xlink:href="#material:pest_control_rodent" x="-6" y="10" height="12" width="12.0" class="key hold glyph material:pest_control_rodent"/>
 <text x="-22" y="-22" class="key tl">COPY</text>
 <use href="#composite_msc_SCRL_DOWN_2ebd2772" xlink:href="#composite_msc_SCRL_DOWN_2ebd2772" x="-1" y="-22" height="14" width="23.333333333333332" class="key tr glyph composite_msc_SCRL_DOWN_2ebd2772"/>
-<use href="#composite_bt_BT_SEL_2_b3b19888" xlink:href="#composite_bt_BT_SEL_2_b3b19888" x="-22" y="8" height="14" width="19.04" class="key bl glyph composite_bt_BT_SEL_2_b3b19888"/>
+<use href="#composite_bt_BT_SEL_2_b3b19888" xlink:href="#composite_bt_BT_SEL_2_b3b19888" x="-22" y="8" height="14" width="19.22666666666667" class="key bl glyph composite_bt_BT_SEL_2_b3b19888"/>
 </g>
 <g transform="translate(739, 157)" class="key keypos-35">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">.</text>
-<use href="#material:drag_pan" xlink:href="#material:drag_pan" x="-18" y="-14" height="36" width="36.0" class="key hold glyph material:drag_pan"/>
+<use href="#material:drag_pan" xlink:href="#material:drag_pan" x="-6" y="10" height="12" width="12.0" class="key hold glyph material:drag_pan"/>
 <text x="-22" y="-22" class="key tl">PASTE</text>
 <use href="#composite_msc_SCRL_UP_716f2faf" xlink:href="#composite_msc_SCRL_UP_716f2faf" x="-2" y="-22" height="14" width="24.23076923076923" class="key tr glyph composite_msc_SCRL_UP_716f2faf"/>
-<use href="#composite_bt_BT_SEL_3_a3676d46" xlink:href="#composite_bt_BT_SEL_3_a3676d46" x="-22" y="8" height="14" width="19.04" class="key bl glyph composite_bt_BT_SEL_3_a3676d46"/>
+<use href="#composite_bt_BT_SEL_3_a3676d46" xlink:href="#composite_bt_BT_SEL_3_a3676d46" x="-22" y="8" height="14" width="19.22666666666667" class="key bl glyph composite_bt_BT_SEL_3_a3676d46"/>
 </g>
 <g transform="translate(795, 192)" class="key keypos-36">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">/</text>
 <text x="-22" y="-22" class="key tl">CUT</text>
 <use href="#composite_msc_SCRL_RIGHT_c32642b1" xlink:href="#composite_msc_SCRL_RIGHT_c32642b1" x="-2" y="-22" height="14" width="23.85185185185185" class="key tr glyph composite_msc_SCRL_RIGHT_c32642b1"/>
-<use href="#composite_bt_BT_SEL_4_d47654c1" xlink:href="#composite_bt_BT_SEL_4_d47654c1" x="-22" y="8" height="14" width="19.04" class="key bl glyph composite_bt_BT_SEL_4_d47654c1"/>
+<use href="#composite_bt_BT_SEL_4_d47654c1" xlink:href="#composite_bt_BT_SEL_4_d47654c1" x="-22" y="8" height="14" width="19.22666666666667" class="key bl glyph composite_bt_BT_SEL_4_d47654c1"/>
 </g>
 <g transform="translate(851, 203)" class="key keypos-37">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -596,9 +602,9 @@ path.combo { stroke: #7f7f7f; }
 </g>
 </g>
 </g>
-<g transform="translate(10, 315)" class="layer-Combos">
-<text x="0" y="5" class="label" id="Combos">Combos</text>
-<g transform="translate(0, 10)">
+<g transform="translate(6, 311)" class="layer-Combos">
+<text x="0" y="3" class="label" id="Combos">Combos</text>
+<g transform="translate(0, 6)">
 <g transform="translate(28, 91)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 </g>
@@ -757,4 +763,4 @@ path.combo { stroke: #7f7f7f; }
 </g>
 </g>
 </g>
-<text x="900.0" y="634.0" class="footer">Hillside46</text></svg>
+<text x="896.0" y="624.0" class="footer">Hillside46</text></svg>

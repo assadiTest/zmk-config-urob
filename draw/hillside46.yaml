@@ -150,7 +150,7 @@ layers:
   - {type: trans}
   - {type: trans}
   - {type: trans}
-  - OUT TOG
+  - $$phosphor:regular/usb$$
   - {type: trans}
   - {type: trans}
   - {type: trans}
@@ -160,7 +160,7 @@ layers:
   - Ctrl
   - Shift
   - {type: trans}
-  - EP TOG
+  - $$phosphor:regular/battery-charging$$
   - {t: '$$mdi:skip-backward$$', h: REWIND}
   - $$mdi:volume-medium$$
   - $$mdi:volume-high$$

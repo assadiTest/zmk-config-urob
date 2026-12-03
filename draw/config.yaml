@@ -65,6 +65,9 @@ parse_config:
     "&key_repeat": $$fa:solid/repeat$$
     "&aim AIM_TOG": "$$phosphor:regular/cheese$$"
 
+    "&ext_power EP_TOG": "$$phosphor:regular/battery-charging$$"
+    "&out OUT_TOG": "$$phosphor:regular/usb$$"
+
   trans_legend: { "t": "", "type": "trans" }
 
   zmk_combos:
@@ -215,11 +218,11 @@ draw_config:
   dark_mode: true
   footer_text: "Hillside46"
   glyph_tap_size: 23
-  glyph_hold_size: 36
+  glyph_hold_size: 12 
   glyph_shifted_size: 14
   legend_rel_y: 1
-  outer_pad_w: 10
-  outer_pad_h: 10
+  outer_pad_w: 6
+  outer_pad_h: 6
   small_pad: 4
 
   svg_style: |
