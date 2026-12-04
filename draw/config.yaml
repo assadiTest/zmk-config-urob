@@ -62,7 +62,7 @@ parse_config:
     "&mkp MB4": Back Click
     "&mkp MB5": Forward Click
 
-    "&key_repeat": $$fa:solid/repeat$$
+    "&key_repeat": ⟳
     "&aim AIM_TOG": "$$phosphor:regular/cheese$$"
 
     "&ext_power EP_TOG": "$$phosphor:regular/battery-charging$$"
@@ -261,7 +261,7 @@ draw_config:
     }
 
     text.tap     { font-weight: 500; }
-    text.hold    { font-weight: 400; font-size: 13px; }
+    text.hold    { font-weight: 400; font-size: 11px; }
     text.shifted { font-weight: 400; font-size: 11px; }
     text.combo, text.left, text.right, text.tl, text.tr, text.bl, text.br { font-size: 10px; }
 

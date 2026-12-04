@@ -39,14 +39,14 @@ layers:
   - {t: ., h: '$$material:drag_pan$$'}
   - /
   - {t: '''', h: '"'}
-  - $$fa:solid/repeat$$
+  - ⟳
   - {t: ⎋, h: Navigation}
   - {t: ⌴, h: Mouse}
   - {t: ↹, h: Media}
   - {t: ⮐, h: Symbol}
   - {t: ⌫, h: Number}
   - {t: ⌦, h: Function}
-  - $$fa:solid/repeat$$
+  - ⟳
   Navigation:
   - {type: trans}
   - {type: trans}
@@ -179,7 +179,7 @@ layers:
   - __COMPOSITE_bt_slot_3__
   - __COMPOSITE_bt_slot_4__
   - __COMPOSITE_bt_slot_5__
-  - $$fa:solid/repeat$$
+  - ⟳
   - {type: trans}
   - {type: trans}
   - {type: trans}

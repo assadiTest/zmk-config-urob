@@ -57,82 +57,85 @@ composite_legends:
     layout:
       direction: horizontal
       cross_align: center
-      gap: 2
-      padding: 1
+      gap: 0 
+      padding: 3
     elements:
+      - type: glyph
+        source: phosphor
+        name: regular/mouse
+        size: 15
       - type: glyph
         source: mdi
         name: arrow-up
-        size: 20
-      - type: glyph
-        source: material
-        name: mouse
-        size: 9
+        size: 15
 
   "&mmv MOVE_DOWN":
     marker: "__COMPOSITE_mmv_move_down__"
     layout:
       direction: horizontal
-      alignment: center
-      spacing: 3
+      cross_align: center
+      gap: 0 
+      padding: 3
     elements:
+      - type: glyph
+        source: phosphor
+        name: regular/mouse
+        size: 15
       - type: glyph
         source: mdi
         name: arrow-down
         size: 15
-      - type: glyph
-        source: material
-        name: mouse
-        size: 13
 
   "&mmv MOVE_LEFT":
     marker: "__COMPOSITE_mmv_move_left__"
     layout:
       direction: horizontal
-      alignment: center
-      spacing: 3
+      cross_align: center
+      gap: 0 
+      padding: 3
     elements:
+      - type: glyph
+        source: phosphor
+        name: regular/mouse
+        size: 15
       - type: glyph
         source: mdi
         name: arrow-left
         size: 15
-      - type: glyph
-        source: material
-        name: mouse
-        size: 13
 
   "&mmv MOVE_RIGHT":
     marker: "__COMPOSITE_mmv_move_right__"
     layout:
       direction: horizontal
-      alignment: center
-      spacing: 3
+      cross_align: center
+      gap: 0 
+      padding: 3
     elements:
+      - type: glyph
+        source: phosphor
+        name: regular/mouse
+        size: 15
       - type: glyph
         source: mdi
         name: arrow-right
         size: 15
-      - type: glyph
-        source: material
-        name: mouse
-        size: 13
 
   "&msc SCRL_UP":
     marker: "__COMPOSITE_msc_scrl_up__"
     layout:
       direction: horizontal
       cross_align: center
-      gap: 1
-      padding: 2
+      gap: 0
+      padding: 3
     elements:
       - type: glyph
         source: phosphor
         name: regular/scroll
-        size: 18
+        size: 21
       - type: glyph
         source: mdi
         name: arrow-up
-        size: 22
+        size: 18
 
   "&msc SCRL_DOWN":
     marker: "__COMPOSITE_msc_scrl_down__"
@@ -156,7 +159,7 @@ composite_legends:
     layout:
       direction: horizontal
       cross_align: center
-      gap: 1
+      gap: 0
       padding: 3
     elements:
       - type: glyph
@@ -173,7 +176,7 @@ composite_legends:
     layout:
       direction: horizontal
       cross_align: center
-      gap: 1
+      gap: 0
       padding: 3
     elements:
       - type: glyph
