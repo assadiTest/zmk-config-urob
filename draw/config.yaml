@@ -275,7 +275,7 @@ draw_config:
     text.combo.hold, text.combo.shifted, text.combo.left, text.combo.right { font-size: 8px; }
 
     text.label, text.footer {
-        fill: var(--color-key);
+        fill: var(--color-text);
         stroke: var(--color-bg);
         stroke-width: 4;
         paint-order: stroke;
@@ -292,23 +292,24 @@ draw_config:
     .icon-tabler > path                             { fill: inherit; stroke: inherit; stroke-width: 2; }
     .icon-tabler > path[stroke="none"][fill="none"] { visibility: hidden; }
 
-        @media (prefers-color-scheme: dark) {
-        svg.keymap {
-            --color-bg:      #a89984;
-            --color-key:     #282828;
-            --color-text:    #d1d6db;
-            --color-ghost:   #928374;
-            --color-dendron: #504945;
-            --color-held:    #665c54;
 
+    @media (prefers-color-scheme: dark) {
+        svg.keymap {
+            --color-bg:      #1d2021;
+            --color-key:     #32302f;
+            --color-text:    #d1d6db;
+            --color-ghost:   #3c3836;
+            --color-dendron: #504945;
+            --color-held:    #45403d;
+    
             --color-sym: #b16286;
             --color-num: #d65d0e;
             --color-fun: #98971a;
-
+    
             --color-nav: #d79921;
             --color-mou: #458588;
             --color-med: #689d6a;
-
+    
             fill: var(--color-text);
         }
     }
