@@ -118,6 +118,7 @@ svg.keymap {
     --color-med: #689d6a;
 
     fill: var(--color-text);
+    color: var(--color-text);
     background-color: var(--color-bg);
     font-family: Calibri, system-ui, sans-serif;
     font-size: 16px;
@@ -166,7 +167,7 @@ path.combo { stroke: var(--color-dendron); stroke-width: 2; stroke-dasharray: 2,
     svg.keymap {
         --color-bg:      #a89984;
         --color-key:     #282828;
-        --color-text:    #ebdbb2;
+        --color-text:    #d1d6db;
         --color-ghost:   #928374;
         --color-dendron: #504945;
         --color-held:    #665c54;
@@ -178,9 +179,12 @@ path.combo { stroke: var(--color-dendron); stroke-width: 2; stroke-dasharray: 2,
         --color-nav: #d79921;
         --color-mou: #458588;
         --color-med: #689d6a;
+
+        fill: var(--color-text);
     }
 }
 
+@media (prefers-color-scheme: dark) {
 svg.keymap { fill: #d1d6db; }
 rect.key { fill: #3f4750; }
 rect.key, rect.combo { stroke: #60666c; }
@@ -190,6 +194,7 @@ text.label, text.footer { stroke: black; }
 text.trans { fill: #7e8184; }
 path.combo { stroke: #7f7f7f; }
 
+}
 
 .keypos-0 text.tl, .keypos-0 use.tl { fill: var(--color-sym); color: var(--color-sym); }
 .keypos-0 text.tr, .keypos-0 use.tr { fill: var(--color-num); color: var(--color-num); }
@@ -277,16 +282,16 @@ path.combo { stroke: #7f7f7f; }
 .keypos-36 text.tr, .keypos-36 use.tr { fill: var(--color-mou); color: var(--color-mou); }
 .keypos-36 text.bl, .keypos-36 use.bl { fill: var(--color-med); color: var(--color-med); }
 .keypos-37 text.bl, .keypos-37 use.bl { fill: var(--color-med); color: var(--color-med); }
-.keypos-31 text.tl, .keypos-31 use.tl { fill: var(--color-med); }
-.keypos-39 text.tr, .keypos-39 use.tr { fill: var(--color-num); }
-.keypos-40 text.tr, .keypos-40 use.tr { fill: var(--color-num); }
-.keypos-41 text.tr, .keypos-41 use.tr { fill: var(--color-num); }
-.keypos-42 text.tr, .keypos-42 use.tr { fill: var(--color-mou); }
-.keypos-42 text.tl, .keypos-42 use.tl { fill: var(--color-med); }
-.keypos-43 text.tr, .keypos-43 use.tr { fill: var(--color-mou); }
-.keypos-43 text.tl, .keypos-43 use.tl { fill: var(--color-med); }
-.keypos-44 text.tr, .keypos-44 use.tr { fill: var(--color-mou); }
-.keypos-44 text.tl, .keypos-44 use.tl { fill: var(--color-med); }
+.keypos-31 text.tl, .keypos-31 use.tl { fill: var(--color-med); color: var(--color-med); }
+.keypos-39 text.tr, .keypos-39 use.tr { fill: var(--color-num); color: var(--color-num); }
+.keypos-40 text.tr, .keypos-40 use.tr { fill: var(--color-num); color: var(--color-num); }
+.keypos-41 text.tr, .keypos-41 use.tr { fill: var(--color-num); color: var(--color-num); }
+.keypos-42 text.tr, .keypos-42 use.tr { fill: var(--color-mou); color: var(--color-mou); }
+.keypos-42 text.tl, .keypos-42 use.tl { fill: var(--color-med); color: var(--color-med); }
+.keypos-43 text.tr, .keypos-43 use.tr { fill: var(--color-mou); color: var(--color-mou); }
+.keypos-43 text.tl, .keypos-43 use.tl { fill: var(--color-med); color: var(--color-med); }
+.keypos-44 text.tr, .keypos-44 use.tr { fill: var(--color-mou); color: var(--color-mou); }
+.keypos-44 text.tl, .keypos-44 use.tl { fill: var(--color-med); color: var(--color-med); }
 .keypos-39 text.hold { fill: var(--color-nav); }
 .keypos-40 text.hold { fill: var(--color-mou); }
 .keypos-41 text.hold { fill: var(--color-med); }

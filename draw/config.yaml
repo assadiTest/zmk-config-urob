@@ -215,7 +215,7 @@ parse_config:
 
 draw_config:
   append_colon_to_layer_header: false
-  dark_mode: true
+  dark_mode: auto
   footer_text: "Hillside46"
   glyph_tap_size: 23
   glyph_hold_size: 12 
@@ -247,6 +247,7 @@ draw_config:
         --color-med: #689d6a;
 
         fill: var(--color-text);
+        color: var(--color-text);
         background-color: var(--color-bg);
         font-family: Calibri, system-ui, sans-serif;
         font-size: 16px;
@@ -295,7 +296,7 @@ draw_config:
         svg.keymap {
             --color-bg:      #a89984;
             --color-key:     #282828;
-            --color-text:    #ebdbb2;
+            --color-text:    #d1d6db;
             --color-ghost:   #928374;
             --color-dendron: #504945;
             --color-held:    #665c54;
@@ -307,5 +308,7 @@ draw_config:
             --color-nav: #d79921;
             --color-mou: #458588;
             --color-med: #689d6a;
+
+            fill: var(--color-text);
         }
     }

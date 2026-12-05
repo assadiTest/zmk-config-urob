@@ -1293,7 +1293,10 @@ def generate_css(
             rules.append(
                 f".keypos-{index} text.{corner}, "
                 f".keypos-{index} use.{corner} "
-                f"{{ fill: var(--color-{color}); }}"
+                f"{{ "
+                f"fill: var(--color-{color}); "
+                f"color: var(--color-{color}); "
+                f"}}"
             )
 
     # Color layer-toggle hold labels.
