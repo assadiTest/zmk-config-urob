@@ -287,7 +287,7 @@ draw_config:
         stroke-width: 4;
         paint-order: stroke;
     }
-    text.label  { font-weight: bold; text-anchor: start; }
+    text.label  { font-weight: bold; text-anchor: start; transform: translateY(8px);}
     text.footer { text-anchor: end; dominant-baseline: auto; }
 
     rect.key, rect.combo, rect.combo-separate { fill: var(--color-key); stroke-width: 0; }
