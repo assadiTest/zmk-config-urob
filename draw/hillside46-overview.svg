@@ -42,8 +42,20 @@
 <svg id="composite_msc_SCRL_UP_716f2faf">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 27" color="inherit"><g transform="scale(1)" color="inherit"><g fill="currentColor" transform="matrix(0.082 0 0 0.082 3 3)" color="inherit"><path d="M96,104a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H104A8,8,0,0,1,96,104Zm8,40h64a8,8,0,0,0,0-16H104a8,8,0,0,0,0,16Zm128,48a32,32,0,0,1-32,32H88a32,32,0,0,1-32-32V64a16,16,0,0,0-32,0c0,5.74,4.83,9.62,4.88,9.66h0A8,8,0,0,1,24,88a7.89,7.89,0,0,1-4.79-1.61h0C18.05,85.54,8,77.61,8,64A32,32,0,0,1,40,32H176a32,32,0,0,1,32,32V168h8a8,8,0,0,1,4.8,1.6C222,170.46,232,178.39,232,192ZM96.26,173.48A8.07,8.07,0,0,1,104,168h88V64a16,16,0,0,0-16-16H67.69A31.71,31.71,0,0,1,72,64V192a16,16,0,0,0,32,0c0-5.74-4.83-9.62-4.88-9.66A7.82,7.82,0,0,1,96.26,173.48ZM216,192a12.58,12.58,0,0,0-3.23-8h-94a26.92,26.92,0,0,1,1.21,8,31.82,31.82,0,0,1-4.29,16H200A16,16,0,0,0,216,192Z" /></g><g id="mdi-arrow-up" transform="matrix(0.75 0 0 0.75 24 4.5)" color="inherit"><path d="M13,20H11V8L5.5,13.5L4.08,12.08L12,4.16L19.92,12.08L18.5,13.5L13,8V20Z" /></g></g></svg>
 </svg>
+<svg id="material:content_copy">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M300-200q-24 0-42-18t-18-42v-560q0-24 18-42t42-18h440q24 0 42 18t18 42v560q0 24-18 42t-42 18H300Zm0-60h440v-560H300v560ZM180-80q-24 0-42-18t-18-42v-620h60v620h500v60H180Zm120-180v-560 560Z" /></svg>
+</svg>
+<svg id="material:content_cut">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M782-114 481-415 364-298q11 17 13.5 33t2.5 35q0 64-43 107T230-80q-64 0-107-43T80-230q0-64 43-107t107-43q18 0 35.5 5t36.5 15l116-116-118-118q-17 8-34.5 11t-35.5 3q-64 0-107-43T80-730q0-64 43-107t107-43q64 0 107 43t43 107q0 19-2.5 36T367-662l514 514v34h-99ZM599-527l-66-66 249-249h99v33L599-527ZM294-666q26-26 26-64t-26-64q-26-26-64-26t-64 26q-26 26-26 64t26 64q26 26 64 26t64-26Zm202.5 203.5Q502-468 502-476t-5.5-13.5Q491-495 483-495t-13.5 5.5Q464-484 464-476t5.5 13.5Q475-457 483-457t13.5-5.5ZM294-166q26-26 26-64t-26-64q-26-26-64-26t-64 26q-26 26-26 64t26 64q26 26 64 26t64-26Z" /></svg>
+</svg>
+<svg id="material:content_paste">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M180-120q-26 0-43-17t-17-43v-600q0-26 17-43t43-17h202q7-35 34.5-57.5T480-920q36 0 63.5 22.5T578-840h202q26 0 43 17t17 43v600q0 26-17 43t-43 17H180Zm0-60h600v-600h-60v90H240v-90h-60v600Zm328.5-611.5Q520-803 520-820t-11.5-28.5Q497-860 480-860t-28.5 11.5Q440-837 440-820t11.5 28.5Q463-780 480-780t28.5-11.5Z" /></svg>
+</svg>
 <svg id="material:drag_pan">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-80 317-243l44-44 89 89v-252H198l84 84-44 44L80-480l159-159 44 44-85 85h252v-252l-84 84-44-44 158-158 158 158-44 44-84-84v252h252l-84-84 44-44 158 158-158 158-44-44 84-84H510v252l89-89 44 44L480-80Z" /></svg>
+</svg>
+<svg id="material:keyboard_capslock">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M240-240v-60h480v60H240Zm240-496 235 235-43 43-192-192-188 188-43-43 231-231Z" /></svg>
 </svg>
 <svg id="material:menu">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M120-240v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z" /></svg>
@@ -51,8 +63,14 @@
 <svg id="material:pest_control_rodent">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M482-120q-96 0-165-62t-77-154q-68-17-114-67T80-522q0-81 60-134.5T282-710h106q14 0 23-10.5t9-24.5q0-14-9-24.5T388-780h-65q-14.02 0-23.51-8.68-9.49-8.67-9.49-21.5 0-12.82 9.5-21.32T322-840h63q39 0 67 28t28 67.5q0 39.5-27.84 67T384-650H278q-57.5 0-97.75 37.5T140-519.94Q140-475 169.5-442t72.5 46q13-88 79.1-146T475-600q21.36 0 42.18 3t37.82 9q8-3 15.98-5.29 7.99-2.28 16.5-4Q596-599 604-599.5t17.11-.5q73.89 0 126.39 51.5T800-423v12q0 7-2 15l36 35q22 21 33.5 46.5t11.5 54.67q0 58.35-40 99.09T741-120H482Zm0-60h257q32 0 56.5-24t24.5-56q0-16.34-7-30.17Q806-304 792-318l-59-58q4-12 5.5-23.5T740-422q0-49-34.51-83.5T621-540q-46 0-78.5 33.35T510-425q0 21.05 6 40.53Q522-365 535-349l-42 42q-23-24-33-55.4T450-427q0-31.27 10-60.14Q470-516 490-539q-8-2-13.5-1.5t-10.5.5q-67 0-117.5 55T298-357q0 35.87 14.5 67.93Q327-257 352.45-232.65q25.45 24.34 59 38.5Q445-180 482-180Zm198-70q-12 0-21-9t-9-21.5q0-12.5 9-21t21.5-8.5q12.5 0 21 8.62 8.5 8.63 8.5 21.38 0 12-8.62 21-8.63 9-21.38 9ZM559-390Z" /></svg>
 </svg>
+<svg id="material:redo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M392-200q-95 0-163.5-64T160-422q0-94 68.5-158T392-644h294L572-758l42-42 186 186-186 186-42-42 114-114H391q-70 0-120.5 46.5T220-422q0 69 50.5 115.5T391-260h310v60H392Z" /></svg>
+</svg>
 <svg id="material:shift_lock">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M320-220v-210H120l360-450 360 450H640v210H320Zm60-60h200v-210h133L480-786 247-490h133v210Zm100-253ZM140-80v-60h680v60H140Z" /></svg>
+</svg>
+<svg id="material:undo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M259-200v-60h310q70 0 120.5-46.5T740-422q0-69-50.5-115.5T569-584H274l114 114-42 42-186-186 186-186 42 42-114 114h294q95 0 163.5 64T800-422q0 94-68.5 158T568-200H259Z" /></svg>
 </svg>
 <svg id="mdi:play-pause">
 <svg xmlns="http://www.w3.org/2000/svg" id="mdi-play-pause" viewBox="0 0 24 24"><path d="M3,5V19L11,12M13,19H16V5H13M18,5V19H21V5" /></svg>
@@ -342,12 +360,12 @@ path.combo { stroke: #7f7f7f; }
 <text x="0" y="1" class="key tap">T</text>
 <text x="-22" y="-22" class="key tl">)</text>
 <text x="22" y="-22" class="key tr">=</text>
-<text x="-22" y="22" class="key bl">⎙</text>
+<text x="-22" y="22" class="key bl">PS</text>
 </g>
 <g transform="translate(571, 52)" class="key keypos-6">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">Y</text>
-<text x="-22" y="-22" class="key tl">UNDO</text>
+<use href="#material:undo" xlink:href="#material:undo" x="-22" y="-22" height="14" width="14.0" class="key tl glyph material:undo"/>
 </g>
 <g transform="translate(627, 44)" class="key keypos-7">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -418,12 +436,12 @@ path.combo { stroke: #7f7f7f; }
 <text x="0" y="1" class="key tap">G</text>
 <text x="-22" y="-22" class="key tl">]</text>
 <text x="22" y="-22" class="key tr">/</text>
-<text x="-22" y="22" class="key bl">⇳⃣</text>
+<text x="-22" y="22" class="key bl">SL</text>
 </g>
 <g transform="translate(571, 108)" class="key keypos-18">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">H</text>
-<text x="-22" y="-22" class="key tl"><tspan style="font-size: 88%">CAPSLOCK</tspan></text>
+<use href="#material:keyboard_capslock" xlink:href="#material:keyboard_capslock" x="-22" y="-22" height="14" width="14.0" class="key tl glyph material:keyboard_capslock"/>
 <use href="#phosphor:regular/battery-charging" xlink:href="#phosphor:regular/battery-charging" x="-22" y="8" height="14" width="14.0" class="key bl glyph phosphor:regular/battery-charging"/>
 </g>
 <g transform="translate(627, 100)" class="key keypos-19">
@@ -503,7 +521,7 @@ path.combo { stroke: #7f7f7f; }
 <text x="0" y="1" class="key tap">B</text>
 <text x="-22" y="-22" class="key tl">}</text>
 <text x="22" y="-22" class="key tr">\</text>
-<text x="-22" y="22" class="key bl">⎉⎊</text>
+<text x="-22" y="22" class="key bl">P/B</text>
 </g>
 <g transform="translate(375, 189)" class="key keypos-30">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -517,7 +535,7 @@ path.combo { stroke: #7f7f7f; }
 <g transform="translate(571, 164)" class="key keypos-32">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">N</text>
-<text x="-22" y="-22" class="key tl">REDO</text>
+<use href="#material:redo" xlink:href="#material:redo" x="-22" y="-22" height="14" width="14.0" class="key tl glyph material:redo"/>
 <use href="#composite_bt_BT_SEL_0_0017a44e" xlink:href="#composite_bt_BT_SEL_0_0017a44e" x="-22" y="8" height="14" width="19.22666666666667" class="key bl glyph composite_bt_BT_SEL_0_0017a44e"/>
 </g>
 <g transform="translate(627, 156)" class="key keypos-33">
@@ -531,7 +549,7 @@ path.combo { stroke: #7f7f7f; }
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">,</text>
 <use href="#material:pest_control_rodent" xlink:href="#material:pest_control_rodent" x="-6" y="10" height="12" width="12.0" class="key hold glyph material:pest_control_rodent"/>
-<text x="-22" y="-22" class="key tl">COPY</text>
+<use href="#material:content_copy" xlink:href="#material:content_copy" x="-22" y="-22" height="14" width="14.0" class="key tl glyph material:content_copy"/>
 <use href="#composite_msc_SCRL_DOWN_2ebd2772" xlink:href="#composite_msc_SCRL_DOWN_2ebd2772" x="-1" y="-22" height="14" width="23.333333333333332" class="key tr glyph composite_msc_SCRL_DOWN_2ebd2772"/>
 <use href="#composite_bt_BT_SEL_2_b3b19888" xlink:href="#composite_bt_BT_SEL_2_b3b19888" x="-22" y="8" height="14" width="19.22666666666667" class="key bl glyph composite_bt_BT_SEL_2_b3b19888"/>
 </g>
@@ -539,14 +557,14 @@ path.combo { stroke: #7f7f7f; }
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">.</text>
 <use href="#material:drag_pan" xlink:href="#material:drag_pan" x="-6" y="10" height="12" width="12.0" class="key hold glyph material:drag_pan"/>
-<text x="-22" y="-22" class="key tl">PASTE</text>
+<use href="#material:content_paste" xlink:href="#material:content_paste" x="-22" y="-22" height="14" width="14.0" class="key tl glyph material:content_paste"/>
 <use href="#composite_msc_SCRL_UP_716f2faf" xlink:href="#composite_msc_SCRL_UP_716f2faf" x="-1" y="-22" height="14" width="23.333333333333332" class="key tr glyph composite_msc_SCRL_UP_716f2faf"/>
 <use href="#composite_bt_BT_SEL_3_a3676d46" xlink:href="#composite_bt_BT_SEL_3_a3676d46" x="-22" y="8" height="14" width="19.22666666666667" class="key bl glyph composite_bt_BT_SEL_3_a3676d46"/>
 </g>
 <g transform="translate(795, 192)" class="key keypos-36">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">/</text>
-<text x="-22" y="-22" class="key tl">CUT</text>
+<use href="#material:content_cut" xlink:href="#material:content_cut" x="-22" y="-22" height="14" width="14.0" class="key tl glyph material:content_cut"/>
 <use href="#composite_msc_SCRL_RIGHT_c32642b1" xlink:href="#composite_msc_SCRL_RIGHT_c32642b1" x="-1" y="-22" height="14" width="23.333333333333332" class="key tr glyph composite_msc_SCRL_RIGHT_c32642b1"/>
 <use href="#composite_bt_BT_SEL_4_d47654c1" xlink:href="#composite_bt_BT_SEL_4_d47654c1" x="-22" y="8" height="14" width="19.22666666666667" class="key bl glyph composite_bt_BT_SEL_4_d47654c1"/>
 </g>

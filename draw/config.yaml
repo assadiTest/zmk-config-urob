@@ -23,6 +23,13 @@ parse_config:
     "&kp LC(INS)": Copy
     "&kp LC(X)": Cut
     "&kp LS(INS)": Paste
+    # Editing actions
+    "&kp K_UNDO": "$$material:undo$$"
+    "&kp K_REDO": "$$material:redo$$"
+    "&kp K_COPY": "$$material:content_copy$$"
+    "&kp K_PASTE": "$$material:content_paste$$"
+    "&kp K_CUT": "$$material:content_cut$$"
+    "&kp CAPSLOCK": "$$material:keyboard_capslock$$"
 
     "&kp LG(LC(LEFT))": PDesk
     "&kp LG(LC(RIGHT))": NDesk
@@ -135,9 +142,9 @@ parse_config:
     C_NEXT: $$mdi:skip-forward$$
     C_PREV: $$mdi:skip-backward$$
 
-    PRINTSCREEN: ⎙
-    SCROLLLOCK: ⇳⃣
-    PAUSE_BREAK: ⎉⎊
+    PRINTSCREEN: PS
+    SCROLLLOCK: SL
+    PAUSE_BREAK: P/B 
 
     KP_NUMLOCK: $$phosphor:regular/calculator$$
     KP_COMMA: ","

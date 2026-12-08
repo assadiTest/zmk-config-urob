@@ -54,7 +54,7 @@ layers:
   - {type: trans}
   - {type: trans}
   - {type: trans}
-  - UNDO
+  - $$material:undo$$
   - ⇱
   - ⇟
   - ⇞
@@ -66,7 +66,7 @@ layers:
   - Ctrl
   - Shift
   - {type: trans}
-  - CAPSLOCK
+  - $$material:keyboard_capslock$$
   - ←
   - ↓
   - ↑
@@ -80,11 +80,11 @@ layers:
   - {type: trans}
   - {type: trans}
   - {type: trans}
-  - REDO
+  - $$material:redo$$
   - Ins
-  - COPY
-  - PASTE
-  - CUT
+  - $$material:content_copy$$
+  - $$material:content_paste$$
+  - $$material:content_cut$$
   - {type: trans}
   - {type: trans}
   - {type: held}
@@ -288,7 +288,7 @@ layers:
   - F7
   - F4
   - F1
-  - ⎙
+  - PS
   - {type: trans}
   - F13
   - F16
@@ -300,7 +300,7 @@ layers:
   - F8
   - F5
   - F2
-  - ⇳⃣
+  - SL
   - {type: trans}
   - {t: F14, h: Shift}
   - {t: F17, h: Ctrl}
@@ -312,7 +312,7 @@ layers:
   - F9
   - F6
   - F3
-  - ⎉⎊
+  - P/B
   - {type: trans}
   - {type: trans}
   - {type: trans}
