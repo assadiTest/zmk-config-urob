@@ -219,19 +219,19 @@ path.combo { stroke: #7f7f7f; }
 .keypos-0 text.tr, .keypos-0 use.tr { fill: var(--color-num); color: var(--color-num); }
 .keypos-1 text.tl, .keypos-1 use.tl { fill: var(--color-sym); color: var(--color-sym); }
 .keypos-1 text.tr, .keypos-1 use.tr { fill: var(--color-num); color: var(--color-num); }
-.keypos-1 text.bl, .keypos-1 use.bl { fill: var(--color-fun); color: var(--color-fun); }
+.keypos-1 text.br, .keypos-1 use.br { fill: var(--color-fun); color: var(--color-fun); }
 .keypos-2 text.tl, .keypos-2 use.tl { fill: var(--color-sym); color: var(--color-sym); }
 .keypos-2 text.tr, .keypos-2 use.tr { fill: var(--color-num); color: var(--color-num); }
-.keypos-2 text.bl, .keypos-2 use.bl { fill: var(--color-fun); color: var(--color-fun); }
+.keypos-2 text.br, .keypos-2 use.br { fill: var(--color-fun); color: var(--color-fun); }
 .keypos-3 text.tl, .keypos-3 use.tl { fill: var(--color-sym); color: var(--color-sym); }
 .keypos-3 text.tr, .keypos-3 use.tr { fill: var(--color-num); color: var(--color-num); }
-.keypos-3 text.bl, .keypos-3 use.bl { fill: var(--color-fun); color: var(--color-fun); }
+.keypos-3 text.br, .keypos-3 use.br { fill: var(--color-fun); color: var(--color-fun); }
 .keypos-4 text.tl, .keypos-4 use.tl { fill: var(--color-sym); color: var(--color-sym); }
 .keypos-4 text.tr, .keypos-4 use.tr { fill: var(--color-num); color: var(--color-num); }
-.keypos-4 text.bl, .keypos-4 use.bl { fill: var(--color-fun); color: var(--color-fun); }
+.keypos-4 text.br, .keypos-4 use.br { fill: var(--color-fun); color: var(--color-fun); }
 .keypos-5 text.tl, .keypos-5 use.tl { fill: var(--color-sym); color: var(--color-sym); }
 .keypos-5 text.tr, .keypos-5 use.tr { fill: var(--color-num); color: var(--color-num); }
-.keypos-5 text.bl, .keypos-5 use.bl { fill: var(--color-fun); color: var(--color-fun); }
+.keypos-5 text.br, .keypos-5 use.br { fill: var(--color-fun); color: var(--color-fun); }
 .keypos-6 text.tl, .keypos-6 use.tl { fill: var(--color-nav); color: var(--color-nav); }
 .keypos-7 text.tl, .keypos-7 use.tl { fill: var(--color-nav); color: var(--color-nav); }
 .keypos-8 text.tl, .keypos-8 use.tl { fill: var(--color-nav); color: var(--color-nav); }
@@ -242,19 +242,19 @@ path.combo { stroke: #7f7f7f; }
 .keypos-12 text.tr, .keypos-12 use.tr { fill: var(--color-num); color: var(--color-num); }
 .keypos-13 text.tl, .keypos-13 use.tl { fill: var(--color-sym); color: var(--color-sym); }
 .keypos-13 text.tr, .keypos-13 use.tr { fill: var(--color-num); color: var(--color-num); }
-.keypos-13 text.bl, .keypos-13 use.bl { fill: var(--color-fun); color: var(--color-fun); }
+.keypos-13 text.br, .keypos-13 use.br { fill: var(--color-fun); color: var(--color-fun); }
 .keypos-14 text.tl, .keypos-14 use.tl { fill: var(--color-sym); color: var(--color-sym); }
 .keypos-14 text.tr, .keypos-14 use.tr { fill: var(--color-num); color: var(--color-num); }
-.keypos-14 text.bl, .keypos-14 use.bl { fill: var(--color-fun); color: var(--color-fun); }
+.keypos-14 text.br, .keypos-14 use.br { fill: var(--color-fun); color: var(--color-fun); }
 .keypos-15 text.tl, .keypos-15 use.tl { fill: var(--color-sym); color: var(--color-sym); }
 .keypos-15 text.tr, .keypos-15 use.tr { fill: var(--color-num); color: var(--color-num); }
-.keypos-15 text.bl, .keypos-15 use.bl { fill: var(--color-fun); color: var(--color-fun); }
+.keypos-15 text.br, .keypos-15 use.br { fill: var(--color-fun); color: var(--color-fun); }
 .keypos-16 text.tl, .keypos-16 use.tl { fill: var(--color-sym); color: var(--color-sym); }
 .keypos-16 text.tr, .keypos-16 use.tr { fill: var(--color-num); color: var(--color-num); }
-.keypos-16 text.bl, .keypos-16 use.bl { fill: var(--color-fun); color: var(--color-fun); }
+.keypos-16 text.br, .keypos-16 use.br { fill: var(--color-fun); color: var(--color-fun); }
 .keypos-17 text.tl, .keypos-17 use.tl { fill: var(--color-sym); color: var(--color-sym); }
 .keypos-17 text.tr, .keypos-17 use.tr { fill: var(--color-num); color: var(--color-num); }
-.keypos-17 text.bl, .keypos-17 use.bl { fill: var(--color-fun); color: var(--color-fun); }
+.keypos-17 text.br, .keypos-17 use.br { fill: var(--color-fun); color: var(--color-fun); }
 .keypos-18 text.tl, .keypos-18 use.tl { fill: var(--color-nav); color: var(--color-nav); }
 .keypos-18 text.bl, .keypos-18 use.bl { fill: var(--color-med); color: var(--color-med); }
 .keypos-19 text.tl, .keypos-19 use.tl { fill: var(--color-nav); color: var(--color-nav); }
@@ -273,19 +273,19 @@ path.combo { stroke: #7f7f7f; }
 .keypos-24 text.tr, .keypos-24 use.tr { fill: var(--color-num); color: var(--color-num); }
 .keypos-25 text.tl, .keypos-25 use.tl { fill: var(--color-sym); color: var(--color-sym); }
 .keypos-25 text.tr, .keypos-25 use.tr { fill: var(--color-num); color: var(--color-num); }
-.keypos-25 text.bl, .keypos-25 use.bl { fill: var(--color-fun); color: var(--color-fun); }
+.keypos-25 text.br, .keypos-25 use.br { fill: var(--color-fun); color: var(--color-fun); }
 .keypos-26 text.tl, .keypos-26 use.tl { fill: var(--color-sym); color: var(--color-sym); }
 .keypos-26 text.tr, .keypos-26 use.tr { fill: var(--color-num); color: var(--color-num); }
-.keypos-26 text.bl, .keypos-26 use.bl { fill: var(--color-fun); color: var(--color-fun); }
+.keypos-26 text.br, .keypos-26 use.br { fill: var(--color-fun); color: var(--color-fun); }
 .keypos-27 text.tl, .keypos-27 use.tl { fill: var(--color-sym); color: var(--color-sym); }
 .keypos-27 text.tr, .keypos-27 use.tr { fill: var(--color-num); color: var(--color-num); }
-.keypos-27 text.bl, .keypos-27 use.bl { fill: var(--color-fun); color: var(--color-fun); }
+.keypos-27 text.br, .keypos-27 use.br { fill: var(--color-fun); color: var(--color-fun); }
 .keypos-28 text.tl, .keypos-28 use.tl { fill: var(--color-sym); color: var(--color-sym); }
 .keypos-28 text.tr, .keypos-28 use.tr { fill: var(--color-num); color: var(--color-num); }
-.keypos-28 text.bl, .keypos-28 use.bl { fill: var(--color-fun); color: var(--color-fun); }
+.keypos-28 text.br, .keypos-28 use.br { fill: var(--color-fun); color: var(--color-fun); }
 .keypos-29 text.tl, .keypos-29 use.tl { fill: var(--color-sym); color: var(--color-sym); }
 .keypos-29 text.tr, .keypos-29 use.tr { fill: var(--color-num); color: var(--color-num); }
-.keypos-29 text.bl, .keypos-29 use.bl { fill: var(--color-fun); color: var(--color-fun); }
+.keypos-29 text.br, .keypos-29 use.br { fill: var(--color-fun); color: var(--color-fun); }
 .keypos-32 text.tl, .keypos-32 use.tl { fill: var(--color-nav); color: var(--color-nav); }
 .keypos-32 text.bl, .keypos-32 use.bl { fill: var(--color-med); color: var(--color-med); }
 .keypos-33 text.tl, .keypos-33 use.tl { fill: var(--color-nav); color: var(--color-nav); }
@@ -332,35 +332,35 @@ path.combo { stroke: #7f7f7f; }
 <text x="0" y="1" class="key tap">Q</text>
 <text x="-22" y="-22" class="key tl">!</text>
 <text x="22" y="-22" class="key tr">+</text>
-<text x="-22" y="22" class="key bl">F10</text>
+<text x="22" y="22" class="key br">F10</text>
 </g>
 <g transform="translate(146, 45)" class="key keypos-2">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">W</text>
 <text x="-22" y="-22" class="key tl">$</text>
 <text x="22" y="-22" class="key tr">7</text>
-<text x="-22" y="22" class="key bl">F7</text>
+<text x="22" y="22" class="key br">F7</text>
 </g>
 <g transform="translate(207, 28)" class="key keypos-3">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">E</text>
 <text x="-22" y="-22" class="key tl">&amp;</text>
 <text x="22" y="-22" class="key tr">4</text>
-<text x="-22" y="22" class="key bl">F4</text>
+<text x="22" y="22" class="key br">F4</text>
 </g>
 <g transform="translate(263, 44)" class="key keypos-4">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">R</text>
 <text x="-22" y="-22" class="key tl">(</text>
 <text x="22" y="-22" class="key tr">1</text>
-<text x="-22" y="22" class="key bl">F1</text>
+<text x="22" y="22" class="key br">F1</text>
 </g>
 <g transform="translate(319, 52)" class="key keypos-5">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">T</text>
 <text x="-22" y="-22" class="key tl">)</text>
 <text x="22" y="-22" class="key tr">=</text>
-<text x="-22" y="22" class="key bl">PS</text>
+<text x="22" y="22" class="key br">PS</text>
 </g>
 <g transform="translate(571, 52)" class="key keypos-6">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -405,7 +405,7 @@ path.combo { stroke: #7f7f7f; }
 <text x="0" y="22" class="key hold">Gui</text>
 <text x="-22" y="-22" class="key tl">@</text>
 <text x="22" y="-22" class="key tr">↹</text>
-<text x="-22" y="22" class="key bl">F11</text>
+<text x="22" y="22" class="key br">F11</text>
 </g>
 <g transform="translate(148, 101)" class="key keypos-14">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -413,7 +413,7 @@ path.combo { stroke: #7f7f7f; }
 <text x="0" y="22" class="key hold">Alt</text>
 <text x="-22" y="-22" class="key tl">%</text>
 <text x="22" y="-22" class="key tr">8</text>
-<text x="-22" y="22" class="key bl">F8</text>
+<text x="22" y="22" class="key br">F8</text>
 </g>
 <g transform="translate(207, 84)" class="key keypos-15">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -421,7 +421,7 @@ path.combo { stroke: #7f7f7f; }
 <text x="0" y="22" class="key hold">Ctrl</text>
 <text x="-22" y="-22" class="key tl">*</text>
 <text x="22" y="-22" class="key tr">5</text>
-<text x="-22" y="22" class="key bl">F5</text>
+<text x="22" y="22" class="key br">F5</text>
 </g>
 <g transform="translate(263, 100)" class="key keypos-16">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -429,14 +429,14 @@ path.combo { stroke: #7f7f7f; }
 <text x="0" y="22" class="key hold">Shift</text>
 <text x="-22" y="-22" class="key tl">[</text>
 <text x="22" y="-22" class="key tr">2</text>
-<text x="-22" y="22" class="key bl">F2</text>
+<text x="22" y="22" class="key br">F2</text>
 </g>
 <g transform="translate(319, 108)" class="key keypos-17">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">G</text>
 <text x="-22" y="-22" class="key tl">]</text>
 <text x="22" y="-22" class="key tr">/</text>
-<text x="-22" y="22" class="key bl">SL</text>
+<text x="22" y="22" class="key br">SL</text>
 </g>
 <g transform="translate(571, 108)" class="key keypos-18">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -493,35 +493,35 @@ path.combo { stroke: #7f7f7f; }
 <text x="0" y="1" class="key tap">Z</text>
 <text x="-22" y="-22" class="key tl">#</text>
 <text x="22" y="-22" class="key tr">⮐</text>
-<text x="-22" y="22" class="key bl">F12</text>
+<text x="22" y="22" class="key br">F12</text>
 </g>
 <g transform="translate(151, 157)" class="key keypos-26">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">X</text>
 <text x="-22" y="-22" class="key tl">^</text>
 <text x="22" y="-22" class="key tr">9</text>
-<text x="-22" y="22" class="key bl">F9</text>
+<text x="22" y="22" class="key br">F9</text>
 </g>
 <g transform="translate(207, 140)" class="key keypos-27">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">C</text>
 <text x="-22" y="-22" class="key tl">|</text>
 <text x="22" y="-22" class="key tr">6</text>
-<text x="-22" y="22" class="key bl">F6</text>
+<text x="22" y="22" class="key br">F6</text>
 </g>
 <g transform="translate(263, 156)" class="key keypos-28">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">V</text>
 <text x="-22" y="-22" class="key tl">{</text>
 <text x="22" y="-22" class="key tr">3</text>
-<text x="-22" y="22" class="key bl">F3</text>
+<text x="22" y="22" class="key br">F3</text>
 </g>
 <g transform="translate(319, 164)" class="key keypos-29">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">B</text>
 <text x="-22" y="-22" class="key tl">}</text>
 <text x="22" y="-22" class="key tr">\</text>
-<text x="-22" y="22" class="key bl">P/B</text>
+<text x="22" y="22" class="key br">P/B</text>
 </g>
 <g transform="translate(375, 189)" class="key keypos-30">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>

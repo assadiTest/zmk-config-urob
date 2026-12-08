@@ -16,7 +16,7 @@ legends:
       corner: tr
       color: num
     - layer: Function
-      corner: bl
+      corner: br
       color: fun
 
   right:
