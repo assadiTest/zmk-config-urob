@@ -1130,6 +1130,49 @@ def validate_overview_config(config: dict) -> None:
                     f"Invalid color variable: {color!r}"
                 )
 
+
+    # Validate optional hold legend configuration.
+    hold_legends = config.get("hold_legends", {})
+
+    if not isinstance(hold_legends, dict):
+        raise ValueError("hold_legends must be a mapping")
+
+    for side in ("left", "right"):
+        item = hold_legends.get(side)
+
+        if item is None:
+            continue
+
+        if not isinstance(item, dict):
+            raise ValueError(
+                f"hold_legends.{side} must be a mapping"
+            )
+
+        for key in ("corner", "color"):
+            if key not in item:
+                raise ValueError(
+                    f"hold_legends.{side} is missing {key!r}"
+                )
+
+        expected_corner = "bl" if side == "left" else "br"
+
+        if item["corner"] != expected_corner:
+            raise ValueError(
+                f"hold_legends.{side}.corner must be "
+                f"{expected_corner!r} in this implementation"
+            )
+
+        color = item["color"]
+
+        if not isinstance(color, str) or not re.fullmatch(
+            r"[a-zA-Z][a-zA-Z0-9_-]*",
+            color,
+        ):
+            raise ValueError(
+                f"Invalid hold legend color: {color!r}"
+            )
+
+
     definitions = config.get("composite_legends", {})
 
     if not isinstance(definitions, dict):
@@ -1180,6 +1223,22 @@ def build_thumb_config(config: dict) -> dict:
         }
 
     return result
+
+
+def build_hold_config(config: dict) -> dict:
+    """Build left/right hold legend configuration."""
+
+    definitions = config.get("hold_legends", {})
+
+    return {
+        side: {
+            "corner": item["corner"],
+            "color": item["color"],
+        }
+        for side in ("left", "right")
+        if (item := definitions.get(side)) is not None
+    }
+
 
 
 # ---------------------------------------------------------------------------
@@ -1245,6 +1304,10 @@ def generate_css(
     thumbs: set[int],
     layer_config: dict,
     thumb_config: dict,
+    hold_config: dict,
+    key_width: float = 60,
+    small_pad: float = 2,
+    glyph_hold_size: float = 12,
 ) -> str:
     """Generate layer-specific CSS using physical key positions."""
 
@@ -1313,6 +1376,62 @@ def generate_css(
                     f"{{ fill: var(--color-{config['color']}); }}"
                 )
 
+
+    # Position and color hold legends on left/right keys only.
+    # Thumb hold legends retain their existing styling.
+
+    hold_inset = 8  # Distance from the key edge, in pixels
+    edge_offset = key_width / 2 - hold_inset
+
+    for side, positions in (
+        ("left", left),
+        ("right", right),
+    ):
+        config = hold_config.get(side)
+
+        if config is None:
+            continue
+
+        color = config["color"]
+
+        direction = -1 if side == "left" else 1
+        anchor = "start" if side == "left" else "end"
+
+        text_offset = direction * edge_offset
+
+        glyph_offset = direction * (
+            edge_offset - glyph_hold_size / 2
+        )
+
+        for index in sorted(positions):
+            key = base[index]
+
+            if not isinstance(key, dict):
+                continue
+
+            if not key.get("h"):
+                continue
+
+            rules.append(
+                f".keypos-{index} text.hold "
+                "{ "
+                f"translate: {format_number(text_offset)}px 0; "
+                f"text-anchor: {anchor}; "
+                f"fill: var(--color-{color}); "
+                f"color: var(--color-{color}); "
+                "}"
+            )
+
+            rules.append(
+                f".keypos-{index} use.hold "
+                "{ "
+                f"translate: {format_number(glyph_offset)}px 0; "
+                f"fill: var(--color-{color}); "
+                f"color: var(--color-{color}); "
+                "}"
+            )
+
+
     return "\n".join(rules) + "\n"
 
 
@@ -1340,6 +1459,9 @@ def generate_overview(
 
     layer_config = build_layer_config(config)
     thumb_config = build_thumb_config(config)
+    hold_config = build_hold_config(config)
+
+    source_draw_config = data.get("draw_config", {})
 
     base = validate_layers(
         layers,
@@ -1460,6 +1582,16 @@ def generate_overview(
         thumbs,
         layer_config,
         thumb_config,
+        hold_config,
+        key_width=float(
+            source_draw_config.get("key_w", 60)
+        ),
+        small_pad=float(
+            source_draw_config.get("small_pad", 2)
+        ),
+        glyph_hold_size=float(
+            source_draw_config.get("glyph_hold_size", 12)
+        ),
     )
 
     # Add CSS as a drawing override.

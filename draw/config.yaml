@@ -317,6 +317,7 @@ draw_config:
             --color-mou: #458588;
             --color-med: #689d6a;
     
+            --color-long: #bbbbbb;
             fill: var(--color-text);
         }
     }

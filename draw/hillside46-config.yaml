@@ -50,6 +50,15 @@ legends:
       corner: tr
       color: fun
 
+hold_legends:
+  left:
+    corner: bl
+    color: long
+
+  right:
+    corner: br
+    color: long
+
 composite_legends:
  
   "&mmv MOVE_UP":

@@ -100,3 +100,31 @@
 .keypos-42 text.hold { fill: var(--color-sym); }
 .keypos-43 text.hold { fill: var(--color-num); }
 .keypos-44 text.hold { fill: var(--color-fun); }
+.keypos-12 text.hold { translate: -22px 0; text-anchor: start; fill: var(--color-long); color: var(--color-long); }
+.keypos-12 use.hold { translate: -16px 0; fill: var(--color-long); color: var(--color-long); }
+.keypos-13 text.hold { translate: -22px 0; text-anchor: start; fill: var(--color-long); color: var(--color-long); }
+.keypos-13 use.hold { translate: -16px 0; fill: var(--color-long); color: var(--color-long); }
+.keypos-14 text.hold { translate: -22px 0; text-anchor: start; fill: var(--color-long); color: var(--color-long); }
+.keypos-14 use.hold { translate: -16px 0; fill: var(--color-long); color: var(--color-long); }
+.keypos-15 text.hold { translate: -22px 0; text-anchor: start; fill: var(--color-long); color: var(--color-long); }
+.keypos-15 use.hold { translate: -16px 0; fill: var(--color-long); color: var(--color-long); }
+.keypos-16 text.hold { translate: -22px 0; text-anchor: start; fill: var(--color-long); color: var(--color-long); }
+.keypos-16 use.hold { translate: -16px 0; fill: var(--color-long); color: var(--color-long); }
+.keypos-24 text.hold { translate: -22px 0; text-anchor: start; fill: var(--color-long); color: var(--color-long); }
+.keypos-24 use.hold { translate: -16px 0; fill: var(--color-long); color: var(--color-long); }
+.keypos-19 text.hold { translate: 22px 0; text-anchor: end; fill: var(--color-long); color: var(--color-long); }
+.keypos-19 use.hold { translate: 16px 0; fill: var(--color-long); color: var(--color-long); }
+.keypos-20 text.hold { translate: 22px 0; text-anchor: end; fill: var(--color-long); color: var(--color-long); }
+.keypos-20 use.hold { translate: 16px 0; fill: var(--color-long); color: var(--color-long); }
+.keypos-21 text.hold { translate: 22px 0; text-anchor: end; fill: var(--color-long); color: var(--color-long); }
+.keypos-21 use.hold { translate: 16px 0; fill: var(--color-long); color: var(--color-long); }
+.keypos-22 text.hold { translate: 22px 0; text-anchor: end; fill: var(--color-long); color: var(--color-long); }
+.keypos-22 use.hold { translate: 16px 0; fill: var(--color-long); color: var(--color-long); }
+.keypos-23 text.hold { translate: 22px 0; text-anchor: end; fill: var(--color-long); color: var(--color-long); }
+.keypos-23 use.hold { translate: 16px 0; fill: var(--color-long); color: var(--color-long); }
+.keypos-34 text.hold { translate: 22px 0; text-anchor: end; fill: var(--color-long); color: var(--color-long); }
+.keypos-34 use.hold { translate: 16px 0; fill: var(--color-long); color: var(--color-long); }
+.keypos-35 text.hold { translate: 22px 0; text-anchor: end; fill: var(--color-long); color: var(--color-long); }
+.keypos-35 use.hold { translate: 16px 0; fill: var(--color-long); color: var(--color-long); }
+.keypos-37 text.hold { translate: 22px 0; text-anchor: end; fill: var(--color-long); color: var(--color-long); }
+.keypos-37 use.hold { translate: 16px 0; fill: var(--color-long); color: var(--color-long); }
