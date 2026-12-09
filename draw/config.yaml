@@ -116,7 +116,7 @@ parse_config:
     DELETE: ⌦
     ESC: ⎋
     ESCAPE: ⎋
-    RET: ⮐
+    RET: "$$material:keyboard_return$$"
     SPACE: ⌴
     TAB: ↹
 

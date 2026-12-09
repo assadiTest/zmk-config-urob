@@ -54,6 +54,9 @@
 <svg id="material:keyboard_capslock">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M240-240v-60h480v60H240Zm240-496 235 235-43 43-192-192-188 188-43-43 231-231Z" /></svg>
 </svg>
+<svg id="material:keyboard_return">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M359-240 120-479l239-239 43 43-167 167h545v-172h60v231H236l166 166-43 43Z" /></svg>
+</svg>
 <svg id="material:menu">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M120-240v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z" /></svg>
 </svg>
@@ -521,7 +524,7 @@ path.combo { stroke: #7f7f7f; }
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="1" class="key tap">Z</text>
 <text x="-22" y="-22" class="key tl">#</text>
-<text x="22" y="-22" class="key tr">⮐</text>
+<use href="#material:keyboard_return" xlink:href="#material:keyboard_return" x="8" y="-22" height="14" width="14.0" class="key tr glyph material:keyboard_return"/>
 <text x="22" y="22" class="key br">F12</text>
 </g>
 <g transform="translate(151, 157)" class="key keypos-26">
@@ -627,7 +630,7 @@ path.combo { stroke: #7f7f7f; }
 </g>
 <g transform="translate(487, 277)" class="key keypos-42">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="1" class="key tap">⮐</text>
+<use href="#material:keyboard_return" xlink:href="#material:keyboard_return" x="-12" y="-10" height="23" width="23.0" class="key tap glyph material:keyboard_return"/>
 <text x="0" y="22" class="key hold">Symbol</text>
 <use href="#mdi:stop" xlink:href="#mdi:stop" x="-22" y="-22" height="14" width="14.0" class="key tl glyph mdi:stop"/>
 <use href="#phosphor:regular/mouse-middle-click" xlink:href="#phosphor:regular/mouse-middle-click" x="8" y="-22" height="14" width="14.0" class="key tr glyph phosphor:regular/mouse-middle-click"/>

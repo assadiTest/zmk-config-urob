@@ -43,7 +43,7 @@ layers:
   - {t: ⎋, h: Navigation}
   - {t: ⌴, h: Mouse}
   - {t: ↹, h: Media}
-  - {t: ⮐, h: Symbol}
+  - {t: '$$material:keyboard_return$$', h: Symbol}
   - {t: ⌫, h: Number}
   - {t: ⌦, h: Function}
   - ⟳
@@ -261,7 +261,7 @@ layers:
   - Gui
   - {type: trans}
   - '*'
-  - ⮐
+  - $$material:keyboard_return$$
   - '9'
   - '6'
   - '3'
