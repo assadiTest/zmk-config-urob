@@ -60,7 +60,7 @@ parse_config:
     "&msc SCRL_LEFT": "__COMPOSITE_msc_scrl_left__"
     "&msc SCRL_RIGHT": "__COMPOSITE_msc_scrl_right__" 
 
-    "&smart_mouse": "$$material:pest_control_rodent$$"
+    "&smart_mouse": "$$phosphor:regular/cat$$"
     "&smart_nav": "$$phosphor:regular/compass-rose$$"
     
     "&mkp LCLK": "$$phosphor:regular/mouse-left-click$$"
