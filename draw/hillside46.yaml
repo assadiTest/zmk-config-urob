@@ -36,7 +36,7 @@ layers:
   - N
   - M
   - {t: ',', h: '$$material:pest_control_rodent$$'}
-  - {t: ., h: '$$material:drag_pan$$'}
+  - {t: ., h: '$$phosphor:regular/compass-rose$$'}
   - /
   - {t: '''', h: '"'}
   - ⟳
