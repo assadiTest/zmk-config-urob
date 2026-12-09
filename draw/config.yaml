@@ -60,7 +60,7 @@ parse_config:
     "&msc SCRL_LEFT": "__COMPOSITE_msc_scrl_left__"
     "&msc SCRL_RIGHT": "__COMPOSITE_msc_scrl_right__" 
 
-    "&smart_mouse": "$$phosphor:regular/cat$$"
+    "&smart_mouse": "$$material:pest_control_rodent$$"
     "&smart_nav": "$$phosphor:regular/compass-rose$$"
     
     "&mkp LCLK": "$$phosphor:regular/mouse-left-click$$"
@@ -70,7 +70,7 @@ parse_config:
     "&mkp MB5": Forward Click
 
     "&key_repeat": ⟳
-    "&aim AIM_TOG": "$$phosphor:regular/cheese$$"
+    "&aim AIM_TOG": "$$phosphor:regular/cat$$"
 
     "&ext_power EP_TOG": "$$phosphor:regular/battery-charging$$"
     "&out OUT_TOG": "$$phosphor:regular/usb$$"

@@ -12,7 +12,7 @@ layers:
   - I
   - O
   - P
-  - $$phosphor:regular/cheese$$
+  - $$phosphor:regular/cat$$
   - {t: '!', h: '|'}
   - {t: A, h: Gui}
   - {t: S, h: Alt}
