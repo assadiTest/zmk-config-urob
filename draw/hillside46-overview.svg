@@ -121,10 +121,10 @@
 <style>svg path { fill: inherit; }
 
 svg.keymap {
-    --color-bg:      #282828;
-    --color-key:     #3c3836;
+    --color-bg:      #20252D;
+    --color-key:     #101010;
     --color-text:    #ebdbb2;
-    --color-ghost:   #504945;
+    --color-ghost:   #171A21;
     --color-dendron: #665c54;
     --color-held:    #504945;
 
@@ -187,22 +187,25 @@ path.combo { stroke: var(--color-dendron); stroke-width: 2; stroke-dasharray: 2,
 
 @media (prefers-color-scheme: dark) {
     svg.keymap {
-        --color-bg:      #1d2021;
-        --color-key:     #32302f;
-        --color-text:    #d1d6db;
-        --color-ghost:   #3c3836;
-        --color-dendron: #504945;
-        --color-held:    #45403d;
-
-        --color-sym: #b16286;
-        --color-num: #d65d0e;
-        --color-fun: #98971a;
-
-        --color-nav: #d79921;
-        --color-mou: #458588;
-        --color-med: #689d6a;
-
-        --color-long: #bbbbbb;
+            /* Neon Circuit – Dark */
+            --color-bg:      #20252D;
+            --color-key:     #101010;
+            --color-text:    #D5DCE5;
+            --color-ghost:   #171A21;
+            --color-dendron: #394350;
+            --color-held:    #303B49;
+        
+            /* Left-hand layers */
+            --color-sym: #00E5FF;
+            --color-num: #FF8A00;
+            --color-fun: #CCFF00;
+        
+            /* Right-hand layers */
+            --color-nav: #39FF14;
+            --color-mou: #FF3CAC;
+            --color-med: #3985FF;
+        
+            --color-long: #8994A3;
         fill: var(--color-text);
     }
 }
