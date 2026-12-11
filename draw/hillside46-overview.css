@@ -128,3 +128,60 @@
 .keypos-35 use.hold { translate: 16px 0; fill: var(--color-long); color: var(--color-long); }
 .keypos-37 text.hold { translate: 22px 0; text-anchor: end; fill: var(--color-long); color: var(--color-long); }
 .keypos-37 use.hold { translate: 16px 0; fill: var(--color-long); color: var(--color-long); }
+
+
+/* Hillside46 generated theme */
+
+svg.keymap {
+    --color-background: #E8EDF4;
+    --color-key: #252B35;
+    --color-ghost: #D5DDE8;
+    --color-held: #46566B;
+    --color-text: #202938;
+    --color-combo: #344F78;
+    --color-combo-border: #60758F;
+    background-color: var(--color-background) !important;
+}
+
+@media (prefers-color-scheme: dark) {
+    svg.keymap {
+    --color-background: #303A49;
+    --color-key: #090C11;
+    --color-ghost: #202A38;
+    --color-held: #46566B;
+    --color-text: #D5DCE5;
+    --color-combo: #1F3D7A;
+    --color-combo-border: #60666C;
+        background-color: var(--color-background) !important;
+    }
+}
+
+/* Explicitly override drawing-library defaults */
+
+svg.keymap rect.key {
+    fill: var(--color-key) !important;
+}
+
+svg.keymap rect.combo,
+svg.keymap rect.combo-separate {
+    fill: var(--color-combo) !important;
+}
+
+svg.keymap .layer-Combos rect.key {
+    fill: var(--color-ghost) !important;
+}
+
+svg.keymap rect.held,
+svg.keymap rect.combo.held {
+    fill: var(--color-held) !important;
+}
+
+svg.keymap rect.key,
+svg.keymap rect.combo {
+    stroke: var(--color-combo-border) !important;
+}
+
+svg.keymap {
+    color: var(--color-text);
+    fill: var(--color-text);
+}

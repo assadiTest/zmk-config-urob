@@ -59,8 +59,26 @@ hold_legends:
     corner: br
     color: long
 
+theme:
+  light:
+    background: "#E8EDF4"
+    key: "#252B35"
+    ghost: "#D5DDE8"
+    held: "#46566B"
+    text: "#202938"
+    combo: "#344F78"
+    combo_border: "#60758F"
+
+  dark:
+    background: "#303A49"
+    key: "#090C11"
+    ghost: "#202A38"
+    held: "#46566B"
+    text: "#D5DCE5"
+    combo: "#1F3D7A"
+    combo_border: "#60666C"
+
 composite_legends:
- 
   "&mmv MOVE_UP":
     marker: "__COMPOSITE_mmv_move_up__"
     layout:

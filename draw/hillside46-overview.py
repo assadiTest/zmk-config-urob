@@ -1057,13 +1057,49 @@ def read_key_positions(
 # Overview configuration validation
 # ---------------------------------------------------------------------------
 
+THEME_COLOR_FIELDS = {
+    "background",
+    "key",
+    "ghost",
+    "held",
+    "text",
+    "combo",
+    "combo_border",
+}
+
+
+def validate_theme_config(theme: dict) -> None:
+    """Validate light and dark theme colors."""
+
+    if not isinstance(theme, dict):
+        raise ValueError("theme must be a mapping")
+
+    for mode in ("light", "dark"):
+        colors = theme.get(mode)
+
+        if not isinstance(colors, dict):
+            raise ValueError(
+                f"theme.{mode} must be a mapping"
+            )
+
+        for field in THEME_COLOR_FIELDS:
+            value = colors.get(field)
+
+            if not isinstance(value, str) or not re.fullmatch(
+                r"#[0-9a-fA-F]{6}",
+                value,
+            ):
+                raise ValueError(
+                    f"Invalid theme color: theme.{mode}.{field}"
+                )
+
+
 def validate_corner(value: str, context: str) -> None:
     if value not in VALID_CORNERS:
         raise ValueError(
             f"{context}: invalid corner {value!r}; "
             f"expected one of {sorted(VALID_CORNERS)}"
         )
-
 
 def validate_overview_config(config: dict) -> None:
     """Validate the generic overview configuration."""
@@ -1179,6 +1215,7 @@ def validate_overview_config(config: dict) -> None:
         raise ValueError(
             "composite_legends must be a mapping"
         )
+    validate_theme_config(config.get("theme"))
 
 
 def build_layer_config(config: dict) -> dict:
@@ -1295,6 +1332,64 @@ def validate_layers(
 # ---------------------------------------------------------------------------
 # CSS generation
 # ---------------------------------------------------------------------------
+
+def generate_theme_css(theme: dict) -> str:
+    """Generate theme CSS with precedence over default drawing styles."""
+
+    def variables(colors):
+        return "\n".join(
+            f"    --color-{name.replace('_', '-')}: {value};"
+            for name, value in colors.items()
+        )
+
+    light = theme["light"]
+    dark = theme["dark"]
+
+    return f"""
+/* Hillside46 generated theme */
+
+svg.keymap {{
+{variables(light)}
+    background-color: var(--color-background) !important;
+}}
+
+@media (prefers-color-scheme: dark) {{
+    svg.keymap {{
+{variables(dark)}
+        background-color: var(--color-background) !important;
+    }}
+}}
+
+/* Explicitly override drawing-library defaults */
+
+svg.keymap rect.key {{
+    fill: var(--color-key) !important;
+}}
+
+svg.keymap rect.combo,
+svg.keymap rect.combo-separate {{
+    fill: var(--color-combo) !important;
+}}
+
+svg.keymap .layer-Combos rect.key {{
+    fill: var(--color-ghost) !important;
+}}
+
+svg.keymap rect.held,
+svg.keymap rect.combo.held {{
+    fill: var(--color-held) !important;
+}}
+
+svg.keymap rect.key,
+svg.keymap rect.combo {{
+    stroke: var(--color-combo-border) !important;
+}}
+
+svg.keymap {{
+    color: var(--color-text);
+    fill: var(--color-text);
+}}
+"""
 
 def generate_css(
     base: list,
@@ -1593,7 +1688,13 @@ def generate_overview(
             source_draw_config.get("glyph_hold_size", 12)
         ),
     )
+    # Generate configurable theme CSS.
+    theme_css = generate_theme_css(
+        config["theme"]
+    )
 
+    css = css + "\n" + theme_css
+    
     # Add CSS as a drawing override.
     draw_config = output.setdefault(
         "draw_config",

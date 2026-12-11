@@ -303,12 +303,12 @@ draw_config:
     @media (prefers-color-scheme: dark) {
         svg.keymap {
                 /* Neon Circuit – Dark */
-                --color-bg:      #20252D;
-                --color-key:     #101010;
+                --color-bg:      #303A49;
+                --color-key:     #090C11;
                 --color-text:    #D5DCE5;
-                --color-ghost:   #171A21;
+                --color-ghost:   #202A38;
                 --color-dendron: #394350;
-                --color-held:    #303B49;
+                --color-held:    #46566B;
             
                 /* Left-hand layers */
                 --color-sym: #00E5FF;
