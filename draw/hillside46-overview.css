@@ -133,6 +133,7 @@
 /* Hillside46 generated theme */
 
 svg.keymap {
+
     --color-background: #E8EDF4;
     --color-key: #252B35;
     --color-ghost: #D5DDE8;
@@ -140,23 +141,48 @@ svg.keymap {
     --color-text: #202938;
     --color-combo: #344F78;
     --color-combo-border: #60758F;
+    --color-sym: #B16286;
+    --color-num: #D65D0E;
+    --color-fun: #98971A;
+    --color-nav: #D79921;
+    --color-mou: #458588;
+    --color-med: #689D6A;
+    --color-long: #665C54;
+
+    /* Compatibility aliases */
+    --color-bg: var(--color-background);
+    --color-dendron: var(--color-combo-border);
+
     background-color: var(--color-background) !important;
 }
 
 @media (prefers-color-scheme: dark) {
     svg.keymap {
-    --color-background: #303A49;
-    --color-key: #090C11;
-    --color-ghost: #202A38;
-    --color-held: #46566B;
-    --color-text: #D5DCE5;
-    --color-combo: #1F3D7A;
-    --color-combo-border: #60666C;
+
+    --color-background: #181A20;
+    --color-key: #0D0F14;
+    --color-ghost: #222630;
+    --color-held: #3A4050;
+    --color-text: #E8ECF4;
+    --color-combo: #29213D;
+    --color-combo-border: #8067A8;
+    --color-sym: #FF00A8;
+    --color-num: #FF9500;
+    --color-fun: #9D4DFF;
+    --color-nav: #00FF55;
+    --color-mou: #00C8FF;
+    --color-med: #E5FF00;
+    --color-long: #A7B0C0;
+
+    /* Compatibility aliases */
+    --color-bg: var(--color-background);
+    --color-dendron: var(--color-combo-border);
+
         background-color: var(--color-background) !important;
     }
 }
 
-/* Explicitly override drawing-library defaults */
+/* Key styling */
 
 svg.keymap rect.key {
     fill: var(--color-key) !important;

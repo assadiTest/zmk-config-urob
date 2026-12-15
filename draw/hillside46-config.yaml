@@ -69,14 +69,32 @@ theme:
     combo: "#344F78"
     combo_border: "#60758F"
 
+    layers:
+      sym: "#B16286"
+      num: "#D65D0E"
+      fun: "#98971A"
+      nav: "#D79921"
+      mou: "#458588"
+      med: "#689D6A"
+      long: "#665C54"
+
   dark:
-    background: "#303A49"
-    key: "#090C11"
-    ghost: "#202A38"
-    held: "#46566B"
-    text: "#D5DCE5"
-    combo: "#1F3D7A"
-    combo_border: "#60666C"
+    background: "#181A20"
+    key: "#0D0F14"
+    ghost: "#222630"
+    held: "#3A4050"
+    text: "#E8ECF4"
+    combo: "#29213D"
+    combo_border: "#8067A8"
+
+    layers:
+      sym: "#FF00A8"
+      num: "#FF9500"
+      fun: "#9D4DFF"
+      nav: "#00FF55"
+      mou: "#00C8FF"
+      med: "#E5FF00"
+      long: "#A7B0C0"
 
 composite_legends:
   "&mmv MOVE_UP":

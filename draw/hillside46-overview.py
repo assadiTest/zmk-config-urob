@@ -1093,6 +1093,30 @@ def validate_theme_config(theme: dict) -> None:
                     f"Invalid theme color: theme.{mode}.{field}"
                 )
 
+        layers = colors.get("layers")
+
+        if not isinstance(layers, dict) or not layers:
+            raise ValueError(
+                f"theme.{mode}.layers must be a mapping"
+            )
+
+        for name, value in layers.items():
+            if not re.fullmatch(
+                r"[a-zA-Z][a-zA-Z0-9_-]*",
+                name,
+            ):
+                raise ValueError(
+                    f"Invalid layer color name: {name}"
+                )
+
+            if not isinstance(value, str) or not re.fullmatch(
+                r"#[0-9a-fA-F]{6}",
+                value,
+            ):
+                raise ValueError(
+                    f"Invalid layer color: theme.{mode}.layers.{name}"
+                )
+
 
 def validate_corner(value: str, context: str) -> None:
     if value not in VALID_CORNERS:
@@ -1334,33 +1358,53 @@ def validate_layers(
 # ---------------------------------------------------------------------------
 
 def generate_theme_css(theme: dict) -> str:
-    """Generate theme CSS with precedence over default drawing styles."""
+    """Generate light and dark theme CSS."""
 
     def variables(colors):
-        return "\n".join(
-            f"    --color-{name.replace('_', '-')}: {value};"
-            for name, value in colors.items()
-        )
+        declarations = []
+
+        for name, value in colors.items():
+            if name == "layers":
+                for layer_name, layer_color in value.items():
+                    declarations.append(
+                        f"    --color-{layer_name}: {layer_color};"
+                    )
+            else:
+                css_name = name.replace("_", "-")
+                declarations.append(
+                    f"    --color-{css_name}: {value};"
+                )
+
+        return "\n".join(declarations)
 
     light = theme["light"]
     dark = theme["dark"]
+
+    def theme_block(colors):
+        return f"""
+{variables(colors)}
+
+    /* Compatibility aliases */
+    --color-bg: var(--color-background);
+    --color-dendron: var(--color-combo-border);
+"""
 
     return f"""
 /* Hillside46 generated theme */
 
 svg.keymap {{
-{variables(light)}
+{theme_block(light)}
     background-color: var(--color-background) !important;
 }}
 
 @media (prefers-color-scheme: dark) {{
     svg.keymap {{
-{variables(dark)}
+{theme_block(dark)}
         background-color: var(--color-background) !important;
     }}
 }}
 
-/* Explicitly override drawing-library defaults */
+/* Key styling */
 
 svg.keymap rect.key {{
     fill: var(--color-key) !important;
