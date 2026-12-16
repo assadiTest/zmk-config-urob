@@ -79,21 +79,21 @@ theme:
       long: "#665C54"
 
   dark:
-    background: "#181A20"
-    key: "#0D0F14"
-    ghost: "#222630"
-    held: "#3A4050"
-    text: "#E8ECF4"
-    combo: "#29213D"
-    combo_border: "#8067A8"
+    background: "#111827"
+    key: "#080D16"
+    ghost: "#202D40"
+    held: "#394B65"
+    text: "#E2EAF5"
+    combo: "#273F78"
+    combo_border: "#526C9B"
 
     layers:
-      sym: "#FF00A8"
-      num: "#FF9500"
-      fun: "#9D4DFF"
-      nav: "#00FF55"
-      mou: "#00C8FF"
-      med: "#E5FF00"
+      sym: "#F0789B"
+      num: "#F2B65D"
+      fun: "#B5D96B"
+      nav: "#A78BFA"
+      mou: "#55CED0"
+      med: "#6495ED"
       long: "#A7B0C0"
 
 composite_legends:

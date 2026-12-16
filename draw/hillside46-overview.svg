@@ -383,19 +383,19 @@ svg.keymap {
 @media (prefers-color-scheme: dark) {
     svg.keymap {
 
-    --color-background: #181A20;
-    --color-key: #0D0F14;
-    --color-ghost: #222630;
-    --color-held: #3A4050;
-    --color-text: #E8ECF4;
-    --color-combo: #29213D;
-    --color-combo-border: #8067A8;
-    --color-sym: #FF00A8;
-    --color-num: #FF9500;
-    --color-fun: #9D4DFF;
-    --color-nav: #00FF55;
-    --color-mou: #00C8FF;
-    --color-med: #E5FF00;
+    --color-background: #111827;
+    --color-key: #080D16;
+    --color-ghost: #202D40;
+    --color-held: #394B65;
+    --color-text: #E2EAF5;
+    --color-combo: #273F78;
+    --color-combo-border: #526C9B;
+    --color-sym: #F0789B;
+    --color-num: #F2B65D;
+    --color-fun: #B5D96B;
+    --color-nav: #A78BFA;
+    --color-mou: #55CED0;
+    --color-med: #6495ED;
     --color-long: #A7B0C0;
 
     /* Compatibility aliases */
